@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-11-28T12:37:36-03:00",
+ "atualizado_em": "2026-11-28T18:35:50-03:00",
  "filtro": "engenharia",
- "total_na_api": 26166,
+ "total_na_api": 26167,
  "ufs_com_falha": [],
  "licitacoes": [
   {
@@ -68904,6 +68904,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/04763273000149/2026/56",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Camara-Municipal-de-Passo-Fundo-3484/CPMP-01-2026-2026-528689"
+  },
+  {
+   "id": "12248100000110-1-000043/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE JUNDIA",
+   "uf": "AL",
+   "municipio": "Jundiá",
+   "categoria": "Edificações",
+   "objeto": "OBRA DE ENGENHARIA PARA EXECUÇÃO INTEGRADA, EM LOTE ÚNICO, DAS OBRAS DE EXECUÇÃO/REQUALIFICAÇÃO DA PRAÇA DA MATRIZ, CONSTRUÇÃO DA PRAÇA FERNANDO COSTA E REFORMA DA PRAÇA MUNICIPAL MARIA LOURDES, NO MUNICÍPIO DE JUNDIÁ/AL.",
+   "valor_estimado": 2380782.64,
+   "data_publicacao": "2026-11-28T14:02:55",
+   "data_abertura": "2026-11-28T15:00:00",
+   "data_encerramento": "2026-12-15T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/12248100000110/2026/43",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]VDdcjAUVInffTTcYU3hl_YHngO7Qk/g/h6UxBwKWOUyP88sQw3p7lNGc7dQDv/W9kVgiyenhyIifHfhuU2UnCTXsrsV4faUUzzgJ6hyqPfE="
   },
   {
    "id": "13937032000160-1-003168/2026",
