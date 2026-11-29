@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-11-29T12:35:31-03:00",
+ "atualizado_em": "2026-11-29T18:38:19-03:00",
  "filtro": "engenharia",
- "total_na_api": 26251,
+ "total_na_api": 26264,
  "ufs_com_falha": [],
  "licitacoes": [
   {
@@ -33833,6 +33833,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/24937",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16021503000482026"
+  },
+  {
+   "id": "00394452000103-1-025431/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "COMANDO DO EXERCITO",
+   "uf": "PA",
+   "municipio": "Santarém",
+   "categoria": "Saneamento",
+   "objeto": " Aquisição de 02 (dois) baldes de 18 litros de impermeabilizante para concreto,  destinados à construção, revestimento e vedação da nova galeria técnica do sistema hidrossanitário do Rancho do 8º BEC.",
+   "valor_estimado": 493.12,
+   "data_publicacao": "2026-11-29T18:03:03",
+   "data_abertura": "2026-11-30T08:00:00",
+   "data_encerramento": "2026-12-07T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25431",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16017106001482026"
   },
   {
    "id": "00460408000146-1-000085/2026",
