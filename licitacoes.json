@@ -1,26 +1,9 @@
 {
- "atualizado_em": "2026-11-29T07:45:41-03:00",
+ "atualizado_em": "2026-11-29T12:35:31-03:00",
  "filtro": "engenharia",
- "total_na_api": 26245,
+ "total_na_api": 26251,
  "ufs_com_falha": [],
  "licitacoes": [
-  {
-   "id": "46189718000179-1-000411/2026",
-   "fonte": "PNCP",
-   "modalidade": "Concorrência - Presencial",
-   "orgao": "MUNICIPIO DE PEDERNEIRAS",
-   "uf": "SP",
-   "municipio": "Pederneiras",
-   "categoria": "Outros",
-   "objeto": "Contratacao das obras de construção de baias para o Canil Municipal, localizado na Rua Jose Ilio Veronez, L 238, Parque Industrial Toufik Rachid Razuk, nesta cidade de Pederneiras SP",
-   "valor_estimado": 543088.16,
-   "data_publicacao": "2026-11-16T08:16:05",
-   "data_abertura": "2026-11-10T09:00:00",
-   "data_encerramento": "2026-11-29T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/46189718000179/2026/411",
-   "link_origem": ""
-  },
   {
    "id": "44723674000190-1-000935/2026",
    "fonte": "PNCP",
@@ -65997,6 +65980,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/16781346000104/2026/206",
    "link_origem": "https://licitanet.com.br/sessao/205939"
+  },
+  {
+   "id": "17702499000262-1-000129/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE CATAGUASES",
+   "uf": "MG",
+   "municipio": "Cataguases",
+   "categoria": "Infraestrutura/OAE",
+   "objeto": "Contratação de empresa de engenharia especializada em obras de engenharia para a execução da construção de uma ponte de concreto na Região denominada Estado,  na estrada de acesso à Chácara Paraíso, no Município de Cataguases/MG.",
+   "valor_estimado": 153809.33,
+   "data_publicacao": "2026-11-29T09:13:09",
+   "data_abertura": "2026-11-30T08:00:00",
+   "data_encerramento": "2026-12-14T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/17702499000262/2026/129",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98430503001012026"
   },
   {
    "id": "17947615000122-1-000099/2026",
