@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-12T12:52:23-03:00",
+ "atualizado_em": "2026-12-12T18:57:57-03:00",
  "filtro": "engenharia",
- "total_na_api": 23494,
+ "total_na_api": 23487,
  "ufs_com_falha": [],
  "licitacoes": [
   {
@@ -22732,6 +22732,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/18404871000136/2026/8",
    "link_origem": "https://app2.licitardigital.com.br/pesquisa/121299"
+  },
+  {
+   "id": "19368697000186-1-000010/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "GABINETE CIVIL DO GOVERNADOR DO ESTADO",
+   "uf": "RN",
+   "municipio": "Natal",
+   "categoria": "Edificações",
+   "objeto": "AQUISIÇÃO DE MATERIAIS DE HIGIENE E LIMPEZA, DETINADOS À MANUTENÇÃO PREDIAL DO GABINETE CIVIL, SEUS ANEXOS, E UNIDADES VINCULADAS À CODACI (CENTRAIS DO CIDADÃO)",
+   "valor_estimado": 16500.0,
+   "data_publicacao": "2026-12-12T16:05:07",
+   "data_abertura": "2026-12-14T08:01:00",
+   "data_encerramento": "2026-12-17T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/19368697000186/2026/10",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92701906000132026"
   },
   {
    "id": "19447639000148-1-000007/2026",
