@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-12T07:54:24-03:00",
+ "atualizado_em": "2026-12-12T12:52:23-03:00",
  "filtro": "engenharia",
- "total_na_api": 23484,
+ "total_na_api": 23494,
  "ufs_com_falha": [],
  "licitacoes": [
   {
@@ -22698,6 +22698,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/18298174000148/2026/98",
    "link_origem": "https://licitanet.com.br/sessao/209591"
+  },
+  {
+   "id": "18392514000103-1-000057/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "MUNICIPIO DE SAO JOSE DO MANTIMENTO",
+   "uf": "MG",
+   "municipio": "São José do Mantimento",
+   "categoria": "Edificações",
+   "objeto": "Aquisição de materiais de construção, consistentes em telhas de concreto, tipo clássica/Slim, cor cinza, e cumeeiras de concreto compatíveis, destinados à execução e/ou conclusão das coberturas de 09 (nove) unidades habitacionais populares, no Município de São José do Mantimento/MG.",
+   "valor_estimado": 39552.11,
+   "data_publicacao": "2026-12-12T11:56:52",
+   "data_abertura": "2026-12-14T08:00:00",
+   "data_encerramento": "2026-12-17T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18392514000103/2026/57",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]Oy520_2VRfVsX_j9/nD_jl3Ywl/70VHHYPnMsTD4tu25/AqUkI3E7cql2zC9uX_gRCV46kcGdTJPuCSwTxLBS2RaakHT4pEbm1sUpWkHUdw="
   },
   {
    "id": "18404871000136-1-000008/2026",
@@ -55100,6 +55117,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/83102277000152/2026/623",
    "link_origem": ""
+  },
+  {
+   "id": "94726320000177-1-000156/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE TIRADENTES DO SUL",
+   "uf": "RS",
+   "municipio": "Tiradentes do Sul",
+   "categoria": "Pavimentação",
+   "objeto": "Contratação de empresa especializada para executar obra de Pavimentação Asfáltica em CBUQ - (Concreto Betuminoso Usinado a Quente), dos trechos: Rua 20 de Março compreendido entre a Rua Henrique Dias e a Rua São Francisco; trecho da Rua João Reinoldo Bach; trecho da Rua João Francisco de Barros compreendido entre a Rua Henrique Dias e a Rua Gustavo Barroso, na cidade de Tiradentes do Sul/RS, incluídos 200 m² (duzentos metros quadrados) de reparos na Avenida Uruguai e Avenida Tiradentes",
+   "valor_estimado": 608924.2,
+   "data_publicacao": "2026-12-12T10:40:34",
+   "data_abertura": "2026-12-11T00:00:00",
+   "data_encerramento": "2026-12-28T09:01:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/94726320000177/2026/156",
+   "link_origem": "https://pregaobanrisul.com.br/editais/0004_2026/360735"
   },
   {
    "id": "08144784000133-1-000137/2026",
