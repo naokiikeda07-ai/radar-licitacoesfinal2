@@ -1,26 +1,9 @@
 {
- "atualizado_em": "2026-12-13T12:55:21-03:00",
+ "atualizado_em": "2026-12-13T18:54:06-03:00",
  "filtro": "engenharia",
- "total_na_api": 23780,
+ "total_na_api": 23782,
  "ufs_com_falha": [],
  "licitacoes": [
-  {
-   "id": "46523122000163-1-000339/2026",
-   "fonte": "PNCP",
-   "modalidade": "Concorrência - Eletrônica",
-   "orgao": "MUNICIPIO DE TABOAO DA SERRA",
-   "uf": "SP",
-   "municipio": "Taboão da Serra",
-   "categoria": "Outros",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS DE MELHORIAS HABITACIONAIS NO ÂMBITO DO PROGRAMA MORAR MELHOR, VOLTADO PARA FAMÍLIAS COM RENDA DE 0 A 3 SALÁRIOS MÍNIMOS",
-   "valor_estimado": 1228946.43,
-   "data_publicacao": "2026-11-30T08:43:05",
-   "data_abertura": "2026-11-30T09:00:00",
-   "data_encerramento": "2026-12-13T17:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/46523122000163/2026/339",
-   "link_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50062"
-  },
   {
    "id": "01179647000195-1-000428/2026",
    "fonte": "PNCP",
@@ -57482,6 +57465,23 @@
    "link_origem": "https://www.montesiao.mg.gov.br/licitacao"
   },
   {
+   "id": "24363590000185-1-000045/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE RUBELITA",
+   "uf": "MG",
+   "municipio": "Rubelita",
+   "categoria": "Saneamento",
+   "objeto": "[Portal de Compras Públicas] - O objeto da presente licitação é a contratação de empresa especializada em\nengenharia para a EXECUÇÃO DE OBRAS DE INFRAESTRUTURA URBANA DE REDE DE\nDRENAGEM – RUBELITA/MG, com recursos provenientes da Transferência Especial nº\n1491000980/2026, Registro SIGCON nº 001824/2026, da Secretaria de Estado de Governo\nde Minas Gerais.",
+   "valor_estimado": 238153.14,
+   "data_publicacao": "2026-12-13T14:31:55",
+   "data_abertura": "2026-12-14T00:00:00",
+   "data_encerramento": "2026-12-29T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24363590000185/2026/45",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Rubelita-2316/CPMP-115-2026-2026-531865"
+  },
+  {
    "id": "75101873000190-1-000686/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -60948,6 +60948,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/04892707000291/2026/57",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39300903000462026"
+  },
+  {
+   "id": "12248878000120-1-000026/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE NOVO LINO",
+   "uf": "AL",
+   "municipio": "Novo Lino",
+   "categoria": "Outros",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA EXECUÇÃO DA OBRA DE CONSTRUÇÃO DE 20 (VINTE) UNIDADES HABITACIONAIS DE INTERESSE SOCIAL NO MUNICÍPIO DE NOVO LINO/AL, NO ÂMBITO DO PROGRAMA MINHA CASA, MINHA VIDA – MCMV FNHIS SUB 50/NOVO PAC, vinculada ao Termo de Compromisso nº 995564/2025/MCIDADES/CAIXA (Operação CAIXA nº 1102854-93) e à Proposta Transferegov nº 038794/2025.",
+   "valor_estimado": 2861189.79,
+   "data_publicacao": "2026-12-13T14:05:08",
+   "data_abertura": "2026-12-14T12:00:00",
+   "data_encerramento": "2026-12-30T12:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/12248878000120/2026/26",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]Fw8n1G377cWGCLUGucwG2x3lp71TeihYBLlfyusYcCdNnMd0_4HRdHtBwHH4Y9GSjVhEUwdo9ijnTur6hShFW_l9iK8m6Nc7qjs4xbPrwVo="
   },
   {
    "id": "18188235000114-1-000093/2026",
