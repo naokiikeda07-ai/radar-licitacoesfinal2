@@ -1,26 +1,9 @@
 {
- "atualizado_em": "2026-12-13T08:08:33-03:00",
+ "atualizado_em": "2026-12-13T12:55:21-03:00",
  "filtro": "engenharia",
- "total_na_api": 23777,
+ "total_na_api": 23780,
  "ufs_com_falha": [],
  "licitacoes": [
-  {
-   "id": "01615124000144-1-000061/2026",
-   "fonte": "PNCP",
-   "modalidade": "Concorrência - Eletrônica",
-   "orgao": "MUNICIPIO DE GOVERNADOR NEWTON BELLO",
-   "uf": "MA",
-   "municipio": "Governador Newton Bello",
-   "categoria": "Saneamento",
-   "objeto": "contratação de empresa especializada em serviços de engenharia, para a construção de poços tubulares,  para captação de água subterrânea objetivando a Construção de Sistema de Abastecimento de água no  Município de Governador de /MA, nos POVOADOS DE OTIDE, PÔR DO SOL, ROSILANDIA, SANTA MARIA DO CABEÇA, SÃO FRANCISCO e  ARARAS. ",
-   "valor_estimado": 3000.0,
-   "data_publicacao": "2026-10-19T15:52:39",
-   "data_abertura": "2026-10-19T15:30:00",
-   "data_encerramento": "2026-12-13T12:45:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01615124000144/2026/61",
-   "link_origem": ""
-  },
   {
    "id": "46523122000163-1-000339/2026",
    "fonte": "PNCP",
@@ -22205,6 +22188,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26157",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16028306001012026"
+  },
+  {
+   "id": "00394452000103-1-026168/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "COMANDO DO EXERCITO",
+   "uf": "MG",
+   "municipio": "Três Corações",
+   "categoria": "Outros",
+   "objeto": "2.1. A contratação de empresa especializada para elaboração do Projeto Executivo de Engenharia e mapeamento da rede sanitária justifica-se pela complexidade técnica da reutilização de áreas desativadas, a necessidade de precisão cadastral da infraestrutura subterrânea e a obrigatoriedade de conformidade legal e ambiental. Uma abordagem genérica ou sem fundamentação executiva robusta eleva drasticamente os riscos de falhas estruturais, contaminação ambiental e desperdício de recursos públicos.\n",
+   "valor_estimado": 48510.0,
+   "data_publicacao": "2026-12-13T09:00:51",
+   "data_abertura": "2026-12-14T08:00:00",
+   "data_encerramento": "2026-12-17T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26168",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16012906003942026"
   },
   {
    "id": "00394460000141-1-000888/2026",
@@ -56921,6 +56921,23 @@
    "link_origem": "https://licitanet.com.br/sessao/206639"
   },
   {
+   "id": "23896970000112-1-000030/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "CAMARA MUNICIPAL DE MARTINHO CAMPOS",
+   "uf": "MG",
+   "municipio": "Martinho Campos",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa especializada em engenharia para a execução da segunda etapa da construção da nova sede da Câmara Municipal de Martinho Campos/MG, em sequência executiva subsequente à primeira etapa, com fornecimento de materiais, mão de obra, equipamentos e demais insumos necessários, conforme projetos, memorial descritivo, planilha orçamentária e demais anexos.",
+   "valor_estimado": 1998670.34,
+   "data_publicacao": "2026-12-13T11:23:53",
+   "data_abertura": "2026-12-13T12:00:00",
+   "data_encerramento": "2026-12-29T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/23896970000112/2026/30",
+   "link_origem": "https://app2.licitardigital.com.br/pesquisa/121948"
+  },
+  {
    "id": "27165729000174-1-000168/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -64093,6 +64110,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/18295295000136/2026/304",
    "link_origem": ""
+  },
+  {
+   "id": "41522160000188-1-000011/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE CORONEL JOSE DIAS",
+   "uf": "PI",
+   "municipio": "Coronel José Dias",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa especializada em preparação de solo para prestação de serviços de aração de terras para pequenos produtores da agricultura familiar de Coronel José Dias – PI, conforme especificações constantes no projeto básico e planilhas orçamentárias.",
+   "valor_estimado": 248678.04,
+   "data_publicacao": "2026-12-13T12:55:38",
+   "data_abertura": "2026-12-13T14:00:00",
+   "data_encerramento": "2027-01-05T07:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/41522160000188/2026/11",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]lGtmAzEg_bBD1KX4MtiU24Gb9wCRDV84PusdonsqhQOsqqfm4QrTkY4YBcMew33C9JC3KDXSnUBMfR5Yb/VhGhh_jNvMHWAzEx7mX2sx8O4="
   },
   {
    "id": "01613853000161-1-000149/2026",
