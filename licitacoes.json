@@ -1,26 +1,9 @@
 {
- "atualizado_em": "2026-12-24T13:59:13-03:00",
+ "atualizado_em": "2026-12-24T22:01:49-03:00",
  "filtro": "engenharia",
- "total_na_api": 17866,
+ "total_na_api": 17905,
  "ufs_com_falha": [],
  "licitacoes": [
-  {
-   "id": "01915313000132-1-000203/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Presencial",
-   "orgao": "MUNICIPIO DE FAZENDA NOVA",
-   "uf": "GO",
-   "municipio": "Fazenda Nova",
-   "categoria": "Edificações",
-   "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS DE PINTURA E REVITALIZAÇÃO DE PRÉDIOS PÚBLICOS NO MUNICÍPIO DE FAZENDA NOVA-GO, COMPREENDENDO EXCLUSIVAMENTE A MÃO DE OBRA, COM OS MATERIAIS FORNECIDOS PELO MUNICÍPIO, EM 23 (VINTE E TRÊS) LOTES, CONFORME PROJETO DE ENGENHARIA E TERMO DE REFERÊNCIA",
-   "valor_estimado": 1103999.42,
-   "data_publicacao": "2026-12-16T08:29:05",
-   "data_abertura": "2026-12-04T14:28:19",
-   "data_encerramento": "2026-12-24T15:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01915313000132/2026/203",
-   "link_origem": ""
-  },
   {
    "id": "01623783000122-1-000103/2026",
    "fonte": "PNCP",
@@ -833,7 +816,7 @@
    "data_publicacao": "2026-12-09T09:00:08",
    "data_abertura": "2026-12-09T12:00:00",
    "data_encerramento": "2026-12-28T08:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/18116129000125/2026/34",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/121436"
   },
@@ -2975,7 +2958,7 @@
    "data_publicacao": "2026-12-10T04:00:09",
    "data_abertura": "2026-12-10T08:00:00",
    "data_encerramento": "2026-12-28T09:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/29979036000140/2026/196",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=51067705001622026"
   },
@@ -7548,7 +7531,7 @@
    "data_publicacao": "2026-12-09T10:31:16",
    "data_abertura": "2026-12-11T08:00:00",
    "data_encerramento": "2026-12-29T09:30:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/04695284000139/2026/218",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RO/Prefeitura-Municipal-de-Espigao-do-Oeste-960/CPMP-34-CCP-CE-2026-2026-531093"
   },
@@ -12126,6 +12109,23 @@
    "link_origem": ""
   },
   {
+   "id": "37465358000108-1-000077/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "CONFRESA CAMARA MUNICIPAL",
+   "uf": "MT",
+   "municipio": "Confresa",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE CARREGAMENTO, TRANSPORTE, DESCARREGAMENTO, REINSTALAÇÃO E LIMPEZA DOS ESTOFADOS DE 23 (VINTE E TRÊS) CONJUNTOS DE POLTRONAS DO PLENÁRIO, COM PEQUENOS REPAROS NA ESTRUTURA METÁLICA",
+   "valor_estimado": 10086.08,
+   "data_publicacao": "2026-12-24T16:41:00",
+   "data_abertura": "2026-12-24T07:00:00",
+   "data_encerramento": "2026-12-30T14:01:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/37465358000108/2026/77",
+   "link_origem": "https://www.gp.srv.br/transparencia_confresa/servlet/licitacoes_v2?2"
+  },
+  {
    "id": "13937032000160-1-003224/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -12294,6 +12294,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/06226583000150/2027/1",
    "link_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/K2aV9WMdRw9rjQMA"
+  },
+  {
+   "id": "11040888000102-1-000089/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "MUNICIPIO DE GRANITO",
+   "uf": "PE",
+   "municipio": "Granito",
+   "categoria": "Edificações",
+   "objeto": "Contratação de empresa especializada em engenharia para execução da reforma do prédio sede da Secretaria Municipal de Educação do Município de Granito/PE, situado na Avenida José Saraiva Xavier, s/n, Centro, compreendendo o fornecimento de materiais, mão de obra, equipamentos e demais insumos necessários, conforme projeto, memorial descritivo, planilha orçamentária, memórias de cálculo, cronograma físico-financeiro e demais documentos técnicos anexos",
+   "valor_estimado": 130586.91,
+   "data_publicacao": "2026-12-24T18:22:12",
+   "data_abertura": "2026-12-24T18:00:00",
+   "data_encerramento": "2026-12-30T23:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/11040888000102/2026/89",
+   "link_origem": ""
   },
   {
    "id": "30714308000160-1-000021/2026",
@@ -27290,6 +27307,23 @@
    "link_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2569/dados-edital"
   },
   {
+   "id": "11256088000123-1-000060/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE CAPOEIRAS",
+   "uf": "PE",
+   "municipio": "Capoeiras",
+   "categoria": "Pavimentação",
+   "objeto": "Contratação de empresa especializada na execução de obras de engenharia, com fornecimento de materiais, mão de obra, equipamentos, ferramentas, transporte e demais insumos e despesas necessárias à execução de obras e serviços de pavimentação em paralelepípedos graníticos nas localidades do Sítio Mimoso, Sítio Cascavel e Povoado Riacho do Mel, situadas na zona rural do Município de Capoeiras-PE.",
+   "valor_estimado": 887336.54,
+   "data_publicacao": "2026-12-24T12:22:24",
+   "data_abertura": "2026-12-22T18:00:00",
+   "data_encerramento": "2027-01-08T07:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/11256088000123/2026/60",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]AZiHj_0I_RN1zdoHAJcbcWhl___dWOknPHV4nxHBdc6Y0KJqxlT9yx3RgmsyTcHeLPGQfYBV5kTky2M4iEtqIQrSe_67FD8rrn4miIaqxys="
+  },
+  {
    "id": "11358116000113-1-000140/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -32339,6 +32373,23 @@
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/121985"
   },
   {
+   "id": "19738706000183-1-000064/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "CONSORCIO INTERMUNICIPAL MULTISSETORIAL DO VALE DO PIRANGA",
+   "uf": "MG",
+   "municipio": "Ponte Nova",
+   "categoria": "Infraestrutura/OAE",
+   "objeto": " Registro de preços visando a futura e eventual contratação de empresa para fornecimento de materiais de limpeza, higiene pessoal, descartáveis, entre outros para atendimento das Unidades de Acolhimento Institucional localizadas nos municípios de Oratórios, Rio Casca e Piranga, bem como para o Município de Piedade de Ponte Nova",
+   "valor_estimado": 104126.75,
+   "data_publicacao": "2026-12-24T12:13:18",
+   "data_abertura": "2026-12-24T09:00:00",
+   "data_encerramento": "2027-01-11T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/19738706000183/2026/64",
+   "link_origem": "https://app2.licitardigital.com.br/pesquisa/122798"
+  },
+  {
    "id": "20067146000161-1-000071/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -34532,6 +34583,23 @@
    "link_origem": ""
   },
   {
+   "id": "01615784000125-1-000066/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE POCO DE JOSE DE MOURA",
+   "uf": "PB",
+   "municipio": "Poço de José de Moura",
+   "categoria": "Outros",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa para execução de serviços de engenharia destinados à manutenção dos prédios públicos das diversas Secretarias Municipais de Poço de José de Moura/PB, situados nas zonas urbana e rural, com fornecimento de materiais, mão de obra e equipamentos necessários à execução dos serviços",
+   "valor_estimado": 1080275.57,
+   "data_publicacao": "2026-12-24T12:30:07",
+   "data_abertura": "2026-12-24T12:31:00",
+   "data_encerramento": "2027-01-12T07:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01615784000125/2026/66",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Poco-Jose-de-Moura-3002/CPMP-12-2026-2026-533834"
+  },
+  {
    "id": "76206457000119-1-000298/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -35127,6 +35195,23 @@
    "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]lhcdjv7_um3IBs83IoOyEodGFF4A6GW5c9p0vZmNFqQdHddDAdecAbUAINVF2i0yqD1HTW41l3GbsXF22lpDPDydM0KnjrZGIFycswcCSaM="
   },
   {
+   "id": "06554117000101-1-000044/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE LANDRI SALES",
+   "uf": "PI",
+   "municipio": "Landri Sales",
+   "categoria": "Edificações",
+   "objeto": "Construção de Quadra Esportiva, no Município de Landri Sales/PI.",
+   "valor_estimado": 420648.97,
+   "data_publicacao": "2026-12-24T15:36:53",
+   "data_abertura": "2026-12-24T15:20:00",
+   "data_encerramento": "2027-01-12T08:29:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/06554117000101/2026/44",
+   "link_origem": "http://compraslandrisales.com.br"
+  },
+  {
    "id": "18338848000190-1-000091/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -35669,6 +35754,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/01146604000103/2026/172",
    "link_origem": ""
+  },
+  {
+   "id": "06229538000159-1-000001/2027",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE LORETO",
+   "uf": "MA",
+   "municipio": "Loreto",
+   "categoria": "Edificações",
+   "objeto": "contratação de pessoa jurídica do ramo de engenharia para execução dos serviços de reforma e ampliação do Estadio Binezão na sede do Município de Loreto/MA.",
+   "valor_estimado": 2452590.75,
+   "data_publicacao": "2026-12-24T13:28:40",
+   "data_abertura": "2026-12-24T15:00:00",
+   "data_encerramento": "2027-01-12T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/06229538000159/2027/1",
+   "link_origem": "http://www.comprasloreto.com.br"
   },
   {
    "id": "06651616000109-1-000028/2026",
@@ -43180,7 +43282,7 @@
    "data_publicacao": "2026-12-07T04:03:04",
    "data_abertura": "2026-12-07T08:00:00",
    "data_encerramento": "2027-01-14T10:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25853",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16020405000082026"
   },
@@ -43387,6 +43489,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/04217786000154/2026/120",
    "link_origem": ""
+  },
+  {
+   "id": "07731102000126-1-000054/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PARAMBU",
+   "uf": "CE",
+   "municipio": "Parambu",
+   "categoria": "Pavimentação",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO ASFÁLTICA E SINALIZAÇÃO SOBRE BASE DE SOLO COMPACTADO NAS LOCALIDADES DE ACARAPE, GATO E CATOLÉ, NO MUNICÍPIO DE PARAMBU-CE",
+   "valor_estimado": 2721915.41,
+   "data_publicacao": "2026-12-24T14:14:02",
+   "data_abertura": "2026-12-24T14:30:00",
+   "data_encerramento": "2027-01-14T13:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07731102000126/2026/54",
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]sJwM94KVPvFjfxljAzrI/85soxM2_g9pqGO0sv_wIVin6HxYMuVinxB_j6GoGdVNjqAJemzRP1ZKDkedepa1NsbCqMgcZthZg7gcewZsq54="
   },
   {
    "id": "88254883000107-1-000191/2026",
@@ -46719,6 +46838,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/16725392000196/2026/152",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/122423"
+  },
+  {
+   "id": "20905865000104-1-000163/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE INHAPIM",
+   "uf": "MG",
+   "municipio": "Inhapim",
+   "categoria": "Outros",
+   "objeto": "REGISTRO DE PREÇOS PARA A LOCAÇÃO DE CAMINHÕES BASCULANTES TRAÇADOS 6X4, PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE OBRAS.",
+   "valor_estimado": 0,
+   "data_publicacao": "2026-12-24T15:42:10",
+   "data_abertura": "2026-12-24T16:00:00",
+   "data_encerramento": "2027-01-18T12:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/20905865000104/2026/163",
+   "link_origem": ""
   },
   {
    "id": "55071775000140-1-000068/2026",
