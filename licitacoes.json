@@ -1,26 +1,9 @@
 {
- "atualizado_em": "2026-12-24T22:01:49-03:00",
+ "atualizado_em": "2026-12-25T21:51:52-03:00",
  "filtro": "engenharia",
- "total_na_api": 17905,
+ "total_na_api": 17877,
  "ufs_com_falha": [],
  "licitacoes": [
-  {
-   "id": "01623783000122-1-000103/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Eletrônico",
-   "orgao": "MUNICIPIO DE SAO FRANCISCO DE ITABAPOANA",
-   "uf": "RJ",
-   "municipio": "São Francisco de Itabapoana",
-   "categoria": "Edificações",
-   "objeto": "Registro de preços visando a futura e eventual contratação de empresa para execução de manutenção predial, preventiva e corretiva, com adequações e modernizações nas unidades de ensino e prédios administrativos pertencentes a SMECT",
-   "valor_estimado": 14953056.31,
-   "data_publicacao": "2026-12-10T10:24:03",
-   "data_abertura": "2026-12-10T10:30:00",
-   "data_encerramento": "2026-12-24T23:59:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01623783000122/2026/103",
-   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]JS2mnJKOy8vWjah52G3ceVsIz/9iUANi18sJT9QquDHLrMq/8/xJCG8q5glS/EINH6bX6k7lWW9K/2nCBxPFFbNtYq2YXhT5/FSRwPg62Vo="
-  },
   {
    "id": "08182313000110-1-000106/2026",
    "fonte": "PNCP",
@@ -24502,23 +24485,6 @@
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Eugenio-de-Castro-1544/RPE-33-2026-2026-532284"
   },
   {
-   "id": "92465210000173-1-000231/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Eletrônico",
-   "orgao": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO",
-   "uf": "RS",
-   "municipio": "Doutor Maurício Cardoso",
-   "categoria": "Pavimentação",
-   "objeto": "Aquisição de materiais para materiais para manutenção da secretaria e revitalização de passeios públicos e meio fio. O processo Licitatório é exclusivo às Empresas beneficiárias da LC Nº 123/2006.",
-   "valor_estimado": 0,
-   "data_publicacao": "2026-12-24T08:26:16",
-   "data_abertura": "2026-12-28T08:00:00",
-   "data_encerramento": "2027-01-07T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/92465210000173/2026/231",
-   "link_origem": ""
-  },
-  {
    "id": "80881915000192-1-000130/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -27917,6 +27883,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/88768080000170/2026/827",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Sao-Gabriel-1240/PE-67-2026-2026-515933"
+  },
+  {
+   "id": "92465210000173-1-000231/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO",
+   "uf": "RS",
+   "municipio": "Doutor Maurício Cardoso",
+   "categoria": "Pavimentação",
+   "objeto": "Aquisição de materiais para materiais para manutenção da secretaria e revitalização de passeios públicos e meio fio. O processo Licitatório é exclusivo às Empresas beneficiárias da LC Nº 123/2006.",
+   "valor_estimado": 0,
+   "data_publicacao": "2026-12-24T08:26:16",
+   "data_abertura": "2026-12-28T08:00:00",
+   "data_encerramento": "2027-01-08T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/92465210000173/2026/231",
+   "link_origem": ""
   },
   {
    "id": "92465210000173-1-000234/2026",
