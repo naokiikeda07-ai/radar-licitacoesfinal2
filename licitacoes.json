@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-26T12:59:13-03:00",
+ "atualizado_em": "2026-12-26T21:19:12-03:00",
  "filtro": "engenharia",
- "total_na_api": 18063,
+ "total_na_api": 18066,
  "ufs_com_falha": [],
  "licitacoes": [
   {
@@ -8177,7 +8177,7 @@
    "data_publicacao": "2026-12-16T08:29:31",
    "data_abertura": "2026-12-16T08:30:00",
    "data_encerramento": "2026-12-29T10:50:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/18362730000106/2026/24",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/GO/Consorcio-Intermunicipal-de-Desenvolvimento-Basico-e-Ambiental-do-Nordeste-Goiano-CISBAN-5254/PE-11-2026-2026-532451"
   },
@@ -19434,6 +19434,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/82508433000117/2026/151",
    "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1103375"
+  },
+  {
+   "id": "88073291000199-1-000401/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE BAGE",
+   "uf": "RS",
+   "municipio": "Bagé",
+   "categoria": "Pavimentação",
+   "objeto": "Registro de preços para futura aquisição de recompositor de pista (massa asfáltica), tipo CAUQ, destinado à manutenção de pavimentos mediante aplicação a frio.",
+   "valor_estimado": 378000.0,
+   "data_publicacao": "2026-12-26T13:51:13",
+   "data_abertura": "2027-01-05T09:30:00",
+   "data_encerramento": "2027-01-05T09:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/88073291000199/2026/401",
+   "link_origem": ""
   },
   {
    "id": "59851600000106-1-000145/2026",
@@ -39358,6 +39375,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/95583571000102/2026/194",
    "link_origem": ""
+  },
+  {
+   "id": "05149091000145-1-000111/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE CAPANEMA",
+   "uf": "PA",
+   "municipio": "Capanema",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DA OBRA DE REFORMA E AMPLIAÇÃO DAS ESCOLAS: E.M.E.I. CRECHE FERNANDO COSTA, E.M.E.F. MAXIMIANA MENEZES, E.M.E.F. OLGA COSTA PEREIRA E E.M.E.F. INÁCIO FERREIRA DA SILVA, EM CAPANEMA/PA",
+   "valor_estimado": 3314669.7,
+   "data_publicacao": "2026-12-26T14:44:21",
+   "data_abertura": "2026-12-26T15:00:00",
+   "data_encerramento": "2027-01-13T08:45:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/05149091000145/2026/111",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]tz3wuzX6NP04F84a8mV99SHnJ3OEBgggefA57k4IGn5vK2xd8fuudBUvZ3J0I0oBqDM0TL4YVime52SVdcDAqyk48BbHe3_ZSn97b31Hy58="
   },
   {
    "id": "88138292000174-1-000239/2026",
