@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-27T13:46:21-03:00",
+ "atualizado_em": "2026-12-27T21:32:01-03:00",
  "filtro": "engenharia",
- "total_na_api": 18225,
+ "total_na_api": 18233,
  "ufs_com_falha": [],
  "licitacoes": [
   {
@@ -17923,6 +17923,23 @@
    "link_origem": ""
   },
   {
+   "id": "87455531000157-1-000483/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "MUNICIPIO DE PELOTAS",
+   "uf": "RS",
+   "municipio": "Pelotas",
+   "categoria": "Infraestrutura/OAE",
+   "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS DESTINADOS À PREPARAÇÃO, ADEQUAÇÃO E MANUTENÇÃO DA PASSARELA DO SAMBA PARA CARNAVAL DE PELOTAS 2027 - SECULT",
+   "valor_estimado": 47673.81,
+   "data_publicacao": "2026-12-27T21:43:36",
+   "data_abertura": "2026-12-28T08:00:00",
+   "data_encerramento": "2027-01-05T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/87455531000157/2026/483",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pelotas-54/DE-064-2026-2026-533861"
+  },
+  {
    "id": "88488358000156-1-000149/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -27781,6 +27798,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/37465002000166/2026/48",
    "link_origem": "https://licitanet.com.br/sessao/210924"
+  },
+  {
+   "id": "41522145000130-1-000017/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE SAO BRAZ DO PIAUI",
+   "uf": "PI",
+   "municipio": "São Braz do Piauí",
+   "categoria": "Infraestrutura/OAE",
+   "objeto": "O objeto da presente licitação é a escolha da proposta mais vantajosa para celebrar Ata de Registro de Preços para futura e eventual corretiva das instalações elétricas dos prédios públicos e da iluminação pública visando atender às necessidades do município de São Braz do Piauí – PI, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+   "valor_estimado": 188973.2,
+   "data_publicacao": "2026-12-27T16:17:19",
+   "data_abertura": "2026-12-28T00:00:00",
+   "data_encerramento": "2027-01-08T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/41522145000130/2026/17",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]eBJJ1G_BgWe/y3X75qax8p0BNip0nU6_FaFA0xfdHbfxmxiHVO3D5WAjlyGqGRD9HLxrp2o7b79urEB87RwtHTdPDyKb_DlDsqhG_Si8PEU="
   },
   {
    "id": "46068425000133-1-000103/2027",
@@ -40686,6 +40720,23 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92675903000012027"
   },
   {
+   "id": "04628723000190-1-000021/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE AMATURA",
+   "uf": "AM",
+   "municipio": "Amaturá",
+   "categoria": "Pavimentação",
+   "objeto": "[Portal de Compras Públicas] - registro de preços para futura contratação de empresa especializada para execução de serviços comuns de engenharia de pavimentação em concreto, com implantação de calçadas, meio-fio e sarjetas, nas vias urbanas do Município de Amaturá/AM, em lote único",
+   "valor_estimado": 7592023.4,
+   "data_publicacao": "2026-12-27T16:55:37",
+   "data_abertura": "2026-12-29T10:00:00",
+   "data_encerramento": "2027-01-13T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04628723000190/2026/21",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/AM/Prefeitura-Municipal-de-Amatura-5039/CPMP-014-2026-2026-533856"
+  },
+  {
    "id": "04696490000163-1-000022/2027",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -41211,6 +41262,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/26461699000180/2026/439",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13510005000282026"
+  },
+  {
+   "id": "04628723000190-1-000022/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE AMATURA",
+   "uf": "AM",
+   "municipio": "Amaturá",
+   "categoria": "Saneamento",
+   "objeto": "[Portal de Compras Públicas] - registro de preços para futura contratação de empresa especializada para execução de serviços comuns de engenharia de drenagem profunda, com fornecimento e assentamento de tubos de concreto, nas vias urbanas do Município de Amaturá/AM, em lote único",
+   "valor_estimado": 585063.98,
+   "data_publicacao": "2026-12-27T17:02:51",
+   "data_abertura": "2026-12-29T15:00:00",
+   "data_encerramento": "2027-01-13T15:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04628723000190/2026/22",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/AM/Prefeitura-Municipal-de-Amatura-5039/CPMP-015-2026-2026-533857"
   },
   {
    "id": "05816630000152-1-009675/2026",
@@ -43302,6 +43370,23 @@
    "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25853",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16020405000082026"
+  },
+  {
+   "id": "04628723000190-1-000023/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE AMATURA",
+   "uf": "AM",
+   "municipio": "Amaturá",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - construção de escola com 04 (quatro) salas de aula sobre pilotis, na Comunidade Indígena de Maraitá, zona rural do Município de Amaturá/AM",
+   "valor_estimado": 1207453.63,
+   "data_publicacao": "2026-12-27T17:17:33",
+   "data_abertura": "2026-12-30T10:00:00",
+   "data_encerramento": "2027-01-14T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04628723000190/2026/23",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/AM/Prefeitura-Municipal-de-Amatura-5039/CPMP-016-2026-2026-533858"
   },
   {
    "id": "04892707002405-1-000116/2026",
