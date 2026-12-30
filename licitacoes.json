@@ -1,43 +1,9 @@
 {
- "atualizado_em": "2026-12-29T14:40:35-03:00",
+ "atualizado_em": "2026-12-29T22:45:15-03:00",
  "filtro": "engenharia",
- "total_na_api": 16851,
+ "total_na_api": 17339,
  "ufs_com_falha": [],
  "licitacoes": [
-  {
-   "id": "08869489000144-1-000151/2026",
-   "fonte": "PNCP",
-   "modalidade": "Dispensa",
-   "orgao": "MUNICIPIO DE UMBUZEIRO",
-   "uf": "PB",
-   "municipio": "Umbuzeiro",
-   "categoria": "Saneamento",
-   "objeto": "Aquisição de materiais, equipamentos e acessórios destinados à instalação e operacionalização de poços artesianos, visando atender às necessidades de abastecimento de água do Município",
-   "valor_estimado": 65365.1,
-   "data_publicacao": "2026-12-23T12:46:08",
-   "data_abertura": "2026-12-23T12:00:00",
-   "data_encerramento": "2026-12-29T16:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/08869489000144/2026/151",
-   "link_origem": ""
-  },
-  {
-   "id": "28741080000155-1-000144/2026",
-   "fonte": "PNCP",
-   "modalidade": "Credenciamento",
-   "orgao": "MUNICIPIO DE ITABORAI",
-   "uf": "RJ",
-   "municipio": "Itaboraí",
-   "categoria": "Infraestrutura/OAE",
-   "objeto": "O presente Chamamento Público tem por objeto a seleção de imóvel comercial para locação, destinado à\ninstalação e funcionamento do Departamento de Iluminação Pública da Secretaria Municipal de\nServiços Públicos do Município de Itaboraí/RJ",
-   "valor_estimado": 240000.0,
-   "data_publicacao": "2026-12-15T09:30:54",
-   "data_abertura": "2026-12-16T08:00:00",
-   "data_encerramento": "2026-12-29T17:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/28741080000155/2026/144",
-   "link_origem": ""
-  },
   {
    "id": "44556207000112-1-000069/2026",
    "fonte": "PNCP",
@@ -309,23 +275,6 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/01263896000164/2026/1041",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=24010806000542026"
-  },
-  {
-   "id": "01519467000105-1-000074/2026",
-   "fonte": "PNCP",
-   "modalidade": "Dispensa",
-   "orgao": "MUNICIPIO DE SAO LUIS DO PIAUI",
-   "uf": "PI",
-   "municipio": "São Luis do Piauí",
-   "categoria": "Pavimentação",
-   "objeto": "Contratação de empresa para elaboração de projeto técnico de  engenharia destinado à pavimentação em paralelepípedo de estradas vicinais na zona rural  do Município de São Luís do Piauí/PI, compreendendo levantamento planialtimétrico,  elaboração de plantas técnicas, orçamento, memorial descritivo e especificações técnicas,  no âmbito do Convênio Transferegov nº 7AABKO/2026",
-   "valor_estimado": 23110.53,
-   "data_publicacao": "2026-12-23T12:34:59",
-   "data_abertura": "2026-12-23T13:00:00",
-   "data_encerramento": "2026-12-30T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01519467000105/2026/74",
-   "link_origem": ""
   },
   {
    "id": "01612505000170-1-000073/2026",
@@ -1445,7 +1394,7 @@
    "data_publicacao": "2026-12-14T19:37:53",
    "data_abertura": "2026-12-15T08:59:00",
    "data_encerramento": "2026-12-30T08:59:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/01611396000176/2026/39",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/MA/Prefeitura-Municipal-de-Bacabeira-2078/CPMP-012-2026-2026-532168"
   },
@@ -1550,23 +1499,6 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/46248837000155/2026/4336",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SP/Prefeitura-Municipal-de-Vargem-Grande-do-Sul-2886/CPTP-143-2026-2026-523286"
-  },
-  {
-   "id": "46523130000100-1-000291/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Eletrônico",
-   "orgao": "MUNICIPIO DE ITAPECERICA DA SERRA",
-   "uf": "SP",
-   "municipio": "Itapecerica da Serra",
-   "categoria": "Outros",
-   "objeto": "Locação de Caminhões, com Fornecimento de Operador, Combustível, Manutenção Preventiva e Corretiva, Seguro, Encargos Trabalhistas e Demais Insumos Necessários para Execução de Serviços à Zeladoria e Obras Executadas pela Prefeitura de Itapecerica da Serra.",
-   "valor_estimado": 2439275.9,
-   "data_publicacao": "2026-12-14T16:47:48",
-   "data_abertura": "2026-12-15T08:00:00",
-   "data_encerramento": "2026-12-30T08:59:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/46523130000100/2026/291",
-   "link_origem": ""
   },
   {
    "id": "00037457000170-1-000036/2026",
@@ -2380,7 +2312,7 @@
    "data_publicacao": "2026-12-14T20:38:55",
    "data_abertura": "2026-12-14T20:37:44",
    "data_encerramento": "2026-12-30T09:30:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/04263331000175/2026/78",
    "link_origem": "https://licitanet.com.br/sessao/211287"
   },
@@ -2587,6 +2519,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/00530352000159/2026/361",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=01000105003172026"
+  },
+  {
+   "id": "01519467000105-1-000074/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "MUNICIPIO DE SAO LUIS DO PIAUI",
+   "uf": "PI",
+   "municipio": "São Luis do Piauí",
+   "categoria": "Pavimentação",
+   "objeto": "Contratação de empresa para elaboração de projeto técnico de  engenharia destinado à pavimentação em paralelepípedo de estradas vicinais na zona rural  do Município de São Luís do Piauí/PI, compreendendo levantamento planialtimétrico,  elaboração de plantas técnicas, orçamento, memorial descritivo e especificações técnicas,  no âmbito do Convênio Transferegov nº 7AABKO/2026",
+   "valor_estimado": 23110.53,
+   "data_publicacao": "2026-12-23T12:34:59",
+   "data_abertura": "2026-12-23T13:00:00",
+   "data_encerramento": "2026-12-30T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01519467000105/2026/74",
+   "link_origem": ""
   },
   {
    "id": "01612374000120-1-000131/2026",
@@ -7340,11 +7289,11 @@
    "municipio": "Porto Alegre",
    "categoria": "Edificações",
    "objeto": "Contratação de empresa especializada para a execução de obra de\r\nadequação das instalações hidrossanitárias, elétricas, exaustão e\r\narquitetônicas no Centro Administrativo Fernando Ferrari (CAFF),\r\ncontemplando a reforma completa dos sanitários masculinos e femininos do\r\ntérreo ao 6° andares e do 13° ao 20° andares, bem como adaptações de\r\nacessibilidade, conforme projeto executivo a ser entregue e suas\r\nespecificações técnicas, em conformidade com as normas vigentes.",
-   "valor_estimado": 2497927.2,
+   "valor_estimado": 0,
    "data_publicacao": "2026-12-10T16:32:01",
    "data_abertura": "2026-12-10T16:10:00",
    "data_encerramento": "2027-01-04T09:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/87958658000199/2027/11",
    "link_origem": "https://www.compras.rs.gov.br/editais/0001_2027/360684"
   },
@@ -7519,23 +7468,6 @@
    "link_origem": ""
   },
   {
-   "id": "00399857000126-1-000656/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Eletrônico",
-   "orgao": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
-   "uf": "RN",
-   "municipio": "Natal",
-   "categoria": "Pavimentação",
-   "objeto": "Execução dos serviços de capa asfáltica com concreto betuminoso usinado a quente (cbuq), de pavimentação asfáltica com cbuq, de pavimentação asfáltica em tsd e de pavimentação em bloco intertravado de concreto (bloquete), em vias de diversos municípios inseridos na área de atuação da 12ª Superintendência Regional da Codevasf, no Estado do Rio Grande do Norte – Região Mossoró",
-   "valor_estimado": 86873920.0,
-   "data_publicacao": "2026-12-08T13:55:22",
-   "data_abertura": "2026-12-09T08:00:00",
-   "data_encerramento": "2027-01-04T09:59:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/00399857000126/2026/656",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19502005000102026"
-  },
-  {
    "id": "00394452000103-1-024717/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -7667,7 +7599,7 @@
    "data_publicacao": "2026-12-14T14:44:37",
    "data_abertura": "2026-12-15T10:00:00",
    "data_encerramento": "2027-01-04T10:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/29131075000193/2026/510",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98585303005362026"
   },
@@ -9499,11 +9431,11 @@
    "municipio": "Seberi",
    "categoria": "Edificações",
    "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DO RAMO DA CONSTRUÇÃO CIVIL PARA A EXECUÇÃO DE OBRA DE ENGENHARIA, SOB O REGIME DE EMPREITADA POR PREÇO GLOBAL, COMPREENDENDO A CONSTRUÇÃO DE PAVILHÃO EM CONCRETO ARMADO E COBERTO EM ESTRUTURA METÁLICA, DESTINADO A ABRIGAR O SISTEMA DE COMPOSTAGEM DE RESÍDUOS ORGÂNICOS DO CIGRES.",
-   "valor_estimado": 678685.25,
+   "valor_estimado": 0,
    "data_publicacao": "2026-12-11T10:11:09",
    "data_abertura": "2026-12-14T09:00:00",
    "data_encerramento": "2027-01-05T08:59:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Revogada",
    "link": "https://pncp.gov.br/app/editais/07363412000135/2026/12",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Consorcio-Intermunicipal-de-Gestao-de-Residuos-Solidos-CIGRES-3441/CPMP-01-2026-2026-531714"
   },
@@ -9778,6 +9710,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/03342938000188/2026/275",
    "link_origem": "https://app2.licitardigital.com.br/pesquisa/120393"
+  },
+  {
+   "id": "04884574000120-1-000058/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "AGENCIA NACIONAL DO CINEMA",
+   "uf": "RJ",
+   "municipio": "Rio de Janeiro",
+   "categoria": "Edificações",
+   "objeto": "Serviços der higienização e limpeza, através de lavagem a seco, e impermeabilização de poltronas, revestimentos de paredes e carpetes do auditório do Escritório Central da ANCINE, no Rio de Janeiro",
+   "valor_estimado": 8008.42,
+   "data_publicacao": "2026-12-29T13:21:28",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-05T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04884574000120/2026/58",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20300306000342026"
   },
   {
    "id": "04892707000534-1-000045/2025",
@@ -11206,23 +11155,6 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/13646542000188/2026/43",
    "link_origem": "https://licitanet.com.br/sessao/211220"
-  },
-  {
-   "id": "13696521000177-1-000054/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Eletrônico",
-   "orgao": "MUNICIPIO DE ACAJUTIBA",
-   "uf": "BA",
-   "municipio": "Acajutiba",
-   "categoria": "Infraestrutura/OAE",
-   "objeto": "[LICITANET] - Contratação de pessoa jurídica especializada para a prestação de serviços de levantamento topográfico planialtimétrico e cadastral, com georreferenciamento e aerofotogrametria, a fim de demonstrar as unidades imobiliárias, as construções, o sistema viário, as áreas públicas, os acidentes geográficos e os demais elementos existentes, para atender às demandas do Programa de Regularização Fundiária Urbana – REURB no Município de Acajutiba-BA, conforme a Lei Municipal nº 023/2019",
-   "valor_estimado": 0,
-   "data_publicacao": "2026-12-16T11:14:16",
-   "data_abertura": "2026-12-16T11:14:14",
-   "data_encerramento": "2027-01-05T10:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/13696521000177/2026/54",
-   "link_origem": "https://licitanet.com.br/sessao/211524"
   },
   {
    "id": "15126437000305-1-005085/2026",
@@ -15951,6 +15883,23 @@
    "link_origem": ""
   },
   {
+   "id": "17744442000145-1-000122/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "MUNICIPIO DE MERCES",
+   "uf": "MG",
+   "municipio": "Mercês",
+   "categoria": "Outros",
+   "objeto": "[LICITANET] - Contratação de empresa para fornecimento contínuo de nitrogênio líquido, destinado ao abastecimento dos botijões criogênicos utilizados no armazenamento e na conservação de sêmen bovino, para atendimento das necessidades da Secretaria Municipal de Obras e Serviços Urbanos.",
+   "valor_estimado": 5040.0,
+   "data_publicacao": "2026-12-29T12:36:48",
+   "data_abertura": "2026-12-29T12:36:45",
+   "data_encerramento": "2027-01-07T08:01:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/17744442000145/2026/122",
+   "link_origem": "https://licitanet.com.br/sessao/212300"
+  },
+  {
    "id": "87613188000121-1-000387/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -18295,23 +18244,6 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/39467292000102/2026/126",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=53010205001382026"
-  },
-  {
-   "id": "42150664000187-1-000069/2026",
-   "fonte": "PNCP",
-   "modalidade": "Concorrência - Eletrônica",
-   "orgao": "VALEC-ENGENHARIA, CONSTRUCOES E FERROVIAS S/A",
-   "uf": "DF",
-   "municipio": "Brasília",
-   "categoria": "Outros",
-   "objeto": "Prestação de serviços técnicos especializados de engenharia consultiva, por empresa de consultoria técnica especializada, destinados à supervisão e ao apoio à fiscalização das obras de implantação dos Lotes 06FA e 06FC da Ferrovia de Integração Oeste-Leste II – FIOL II (EF-334), localizados no Estado da Bahia, no trecho Caetité/BA–Barreiras/BA, entre as estacas 664+040 e 807+939 (igualdade no km 803+645), com extensão total de 140,552 km.",
-   "valor_estimado": 27161546.13,
-   "data_publicacao": "2026-10-27T16:13:21",
-   "data_abertura": "2026-10-29T10:00:00",
-   "data_encerramento": "2027-01-07T10:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/42150664000187/2026/69",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=27507503000632026"
   },
   {
    "id": "42498733000148-1-000253/2027",
@@ -21068,7 +21000,7 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98000503002282026"
   },
   {
-   "id": "12332946000134-1-000036/2026",
+   "id": "12332946000134-1-000038/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
    "orgao": "MUNICIPIO DE UNIAO DOS PALMARES",
@@ -21077,12 +21009,12 @@
    "categoria": "Outros",
    "objeto": "Contratação de empresa especializada para execução de serviços de engenharia referente a Reforma do Centro de Referência de Assistência Social – CRAS Jailton Cavalcante, no Bairro Sagrada Família, no Município de União dos Palmares/AL.",
    "valor_estimado": 511886.96,
-   "data_publicacao": "2026-12-16T10:53:43",
+   "data_publicacao": "2026-12-29T19:37:48",
    "data_abertura": "2026-12-16T11:00:00",
    "data_encerramento": "2027-01-08T09:30:00",
    "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/12332946000134/2026/36",
-   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]NY2QmCCsvdDvggHoptKFSGYvV/mUvOT3CqHpuS5ThLHC6I8eYF13BBEORIsJVPMIRpSd9P02z2wG_0y7J5APBDil2Ook5qN_/HvNekV9O0E="
+   "link": "https://pncp.gov.br/app/editais/12332946000134/2026/38",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]9C5mDRh1_Yctns/8nlBjfdFpvHwTOdkhyhHXIvxvbYmxPa7bENVA2ByfkvDkv4Jpdoa1hjUpXPFKCW8d7HIvrMaoEyDQgJ6zj3Gz8SelTj0="
   },
   {
    "id": "13128855000144-1-000119/2026",
@@ -22372,7 +22304,7 @@
    "data_publicacao": "2026-11-05T13:19:43",
    "data_abertura": "2026-11-05T08:01:00",
    "data_encerramento": "2027-01-11T08:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/21325226000132/2026/25",
    "link_origem": "https://app2.licitardigital.com.br/pesquisa/115481"
   },
@@ -24808,7 +24740,7 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98476703000032027"
   },
   {
-   "id": "59307595000175-1-000264/2026",
+   "id": "59307595000175-1-000265/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
    "orgao": "MUNICIPIO DE SAO CAETANO DO SUL",
@@ -24817,11 +24749,11 @@
    "categoria": "Outros",
    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ENGENHARIA E TECNOLOGIA DA INFORMAÇÃO, DESTINADOS À IMPLANTAÇÃO DE AMBIENTE INTEGRADO DE GESTÃO TERRITORIAL, TRIBUTÁRIA E ADMINISTRATIVA DO MUNICÍPIO DE SÃO CAETANO DO SUL/SP",
    "valor_estimado": 15784175.23,
-   "data_publicacao": "2026-12-29T11:35:35",
+   "data_publicacao": "2026-12-29T17:55:48",
    "data_abertura": "2026-12-21T17:00:00",
    "data_encerramento": "2027-01-11T09:30:00",
    "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/59307595000175/2026/264",
+   "link": "https://pncp.gov.br/app/editais/59307595000175/2026/265",
    "link_origem": ""
   },
   {
@@ -25981,23 +25913,6 @@
    "link_origem": "https://portal.licitanet.com.br/acesso-visitante/WkptbW5aU20="
   },
   {
-   "id": "11358116000113-1-000140/2026",
-   "fonte": "PNCP",
-   "modalidade": "Concorrência - Eletrônica",
-   "orgao": "MUNICIPIO DE SERTANIA",
-   "uf": "PE",
-   "municipio": "Sertânia",
-   "categoria": "Edificações",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA DA QUADRA POLIESPORTIVA LOCALIZADA NO POVOADO RIO DA BARRA, NO MUNICÍPIO DE SERTÂNIA - PE",
-   "valor_estimado": 386882.19,
-   "data_publicacao": "2026-12-22T10:07:46",
-   "data_abertura": "2026-12-22T08:00:00",
-   "data_encerramento": "2027-01-12T07:00:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/11358116000113/2026/140",
-   "link_origem": "http://www.portaldesertania.com.br"
-  },
-  {
    "id": "14042667000161-1-000208/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -26115,6 +26030,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/83158105000109/2026/71",
    "link_origem": ""
+  },
+  {
+   "id": "87612933000118-1-000134/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ALPESTRE",
+   "uf": "RS",
+   "municipio": "Alpestre",
+   "categoria": "Outros",
+   "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MADEIRAS BRUTAS, BENEFICIADAS, TRATADAS E DEMAIS ITENS CORRELATOS, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E TRÂNSITO DO MUNICÍPIO DE ALPESTRE/RS.",
+   "valor_estimado": 580845.0,
+   "data_publicacao": "2026-12-29T15:47:53",
+   "data_abertura": "2026-12-29T16:00:00",
+   "data_encerramento": "2027-01-12T07:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/87612933000118/2026/134",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Alpestre-251/RPE-40-2026-2026-534127"
   },
   {
    "id": "01612812000150-1-000198/2026",
@@ -27392,6 +27324,23 @@
    "link_origem": ""
   },
   {
+   "id": "01602022000194-1-000481/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE BOA VISTA DO SUL",
+   "uf": "RS",
+   "municipio": "Boa Vista do Sul",
+   "categoria": "Outros",
+   "objeto": "OBRAS E INSTALAÇÕES",
+   "valor_estimado": 29246.33,
+   "data_publicacao": "2026-12-09T15:51:02",
+   "data_abertura": "2026-12-09T09:00:00",
+   "data_encerramento": "2027-01-12T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01602022000194/2026/481",
+   "link_origem": ""
+  },
+  {
    "id": "01612534000131-1-000035/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -27917,6 +27866,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/07974082000114/2026/203",
    "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]Pgu1WTSbKhbrsTJkvQudaqEBWSienqAc3X6Zyy01_l6kSq_7ieA99fNT6K7uQzilNt8knT7bEumW_L5H7HmNRpaec0aOezqqkIC/Dw63V3E="
+  },
+  {
+   "id": "08309536000103-1-000113/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE JOAO CAMARA",
+   "uf": "RN",
+   "municipio": "João Câmara",
+   "categoria": "Pavimentação",
+   "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE PARALELEPÍPEDOS DE PEDRA CALCÁRIA E MEIO-FIO DE CONCRETO PRÉ-MOLDADO, DESTINADOS À EXECUÇÃO E MANUTENÇÃO DE OBRAS DE PAVIMENTAÇÃO E INFRAESTRUTURA VIÁRIA NO MUNICÍPIO DE JOÃO CÂMARA/RN.",
+   "valor_estimado": 800838.72,
+   "data_publicacao": "2026-12-29T15:54:14",
+   "data_abertura": "2026-12-30T09:00:00",
+   "data_encerramento": "2027-01-12T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08309536000103/2026/113",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Joao-Camara-1102/RPE-025-2026-2026-526116"
   },
   {
    "id": "10393593000157-1-000067/2026",
@@ -33240,6 +33206,23 @@
    "link_origem": ""
   },
   {
+   "id": "91566885000146-1-000089/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE PROTASIO ALVES",
+   "uf": "RS",
+   "municipio": "Protásio Alves",
+   "categoria": "Outros",
+   "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE 01 (UMA) MINIESCAVADEIRA HIDRÁULICA, NOVA, ZERO HORA, DE PRIMEIRO USO, COM PESO OPERACIONAL ENTRE 3.200 KG E 3.600 KG, DESTINADA AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE OBRAS E TRÂNSITO DO MUNICÍPIO DE PROTÁSIO ALVES/RS.",
+   "valor_estimado": 348300.0,
+   "data_publicacao": "2026-12-29T14:25:03",
+   "data_abertura": "2026-12-29T15:00:00",
+   "data_encerramento": "2027-01-13T13:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/91566885000146/2026/89",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Protasio-Alves-4733/PE-24-2026-2026-534108"
+  },
+  {
    "id": "22981153000108-1-000029/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -33716,6 +33699,23 @@
    "link_origem": ""
   },
   {
+   "id": "07551179000114-1-000004/2027",
+   "fonte": "PNCP",
+   "modalidade": "Pré-qualificação",
+   "orgao": "MUNICIPIO DE QUITERIANOPOLIS",
+   "uf": "CE",
+   "municipio": "Quiterianópolis",
+   "categoria": "Pavimentação",
+   "objeto": "PRÉ-QUALIFICAÇÃO PARA CONSTRUÇÃO DE PAVIMENTAÇÃO ASFÁLTICA NO DISTRITO DE SÃO FRANCISCO AO SÍTIO AREIAS E AO DISTRITO DE SÃO RAIMUNDO - CONFORME CONVÊNIO Nº 7AAGWH/2026 - MIDR",
+   "valor_estimado": 0,
+   "data_publicacao": "2026-12-29T14:40:16",
+   "data_abertura": "2026-12-29T00:00:00",
+   "data_encerramento": "2027-01-14T07:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07551179000114/2027/4",
+   "link_origem": "http://precodereferencia.m2atecnologia.com.br/c/Ua3XalTDRmWzALP_rbIgYA.TJns-g8lahZK/"
+  },
+  {
    "id": "80637457000140-1-000142/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -33833,6 +33833,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/10091551000161/2026/16",
    "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]xcWBQIXYHWr0uokIyhzkf74ZWCUi9GBAlWqb5zIggJ_6ebVSmCxh09C5Ug1WDDRSvyiKUtEvdsForpvgcnwz2TFZQ10FpP_TALfAmgMassc="
+  },
+  {
+   "id": "10140978000102-1-000035/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE JUPI",
+   "uf": "PE",
+   "municipio": "Jupi",
+   "categoria": "Edificações",
+   "objeto": "MELHORIAS DE INFRAESTRUTURA DE ESCOLAS NO MUNICÍPIO DE JUPI: REFORMA, CONSTRUÇÃO E AMPLIAÇÃO",
+   "valor_estimado": 1098518.0,
+   "data_publicacao": "2026-12-29T15:09:48",
+   "data_abertura": "2026-12-29T15:16:00",
+   "data_encerramento": "2027-01-14T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/10140978000102/2026/35",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]hjCdKNovlxO48nJoFfqkB9hXsL1eBwShm5dUl0Yb9JhM4Pu5IgcATCy424Db/raC8phoHoN5s8zxrgNUVvFqKcnIv06GI5kjr8jVKGoCyng="
   },
   {
    "id": "11358165000156-1-000061/2026",
@@ -34634,23 +34651,6 @@
    "link_origem": ""
   },
   {
-   "id": "46638714000120-1-000465/2026",
-   "fonte": "PNCP",
-   "modalidade": "Pregão - Eletrônico",
-   "orgao": "MUNICIPIO DE TREMEMBE",
-   "uf": "SP",
-   "municipio": "Tremembé",
-   "categoria": "Edificações",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM RESTAURAÇÃO DO PISO DE MADEIRA E PINTURA DA ÁREAS DE DEMARCAÇÃO ESPORTIVA, DO GINÁSIO JOÃO BATISTA DO NASCIMENTO LIMA, CONFORME ESPECIFICAÇÕES E QUANTIDADES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
-   "valor_estimado": 69600.0,
-   "data_publicacao": "2026-12-28T15:46:31",
-   "data_abertura": "2026-12-28T18:00:00",
-   "data_encerramento": "2027-01-14T08:59:00",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/46638714000120/2026/465",
-   "link_origem": ""
-  },
-  {
    "id": "83039842000184-1-000344/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -35159,6 +35159,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/18128207000101/2026/321",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/122278"
+  },
+  {
+   "id": "18312967000174-1-000110/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE CARMO DA MATA",
+   "uf": "MG",
+   "municipio": "Carmo da Mata",
+   "categoria": "Infraestrutura/OAE",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS NA MANUTENÇÃO DO SISTEMA MUNICIPAL DE ILUMINAÇÃO PÚBLICA, ABRANGENDO A ZONA URBANA, AS ÁREAS URBANAS ESPECIAIS E A ZONA RURAL DO MUNICÍPIO DE CARMO DA MATA/MG, COM O FORNECIMENTO DE TODOS OS MATERIAIS, EQUIPAMENTOS, ACESSÓRIOS E MÃO DE OBRA NECESSÁRIOS, INCLUÍDA A RETIRADA E A DESTINAÇÃO AMBIENTALMENTE ADEQUADA DAS LUMINÁRIAS E LÂMPADAS SUBSTITUÍDAS.",
+   "valor_estimado": 1747987.5,
+   "data_publicacao": "2026-12-29T16:06:08",
+   "data_abertura": "2026-12-29T09:00:00",
+   "data_encerramento": "2027-01-14T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18312967000174/2026/110",
+   "link_origem": "https://app2.licitardigital.com.br/pesquisa/122880"
   },
   {
    "id": "20321585000159-1-000001/2027",
@@ -35824,6 +35841,23 @@
    "link_origem": ""
   },
   {
+   "id": "05058441000168-1-000146/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE ANANINDEUA",
+   "uf": "PA",
+   "municipio": "Ananindeua",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SERVIÇO DE REFORMA COM AMPLIAÇÃO DA PRAÇA CARLOS AUGUSTO RODRIGUES DOS SANTOS NO CONJUNTO ARIRI, conforme as características e especificações contidas no Edital e seus anexos.\n\n1.2.\tA licitação será realizada em um único item, conforme a tabela constante do Projeto Básico/Termo de Referência.\n\n1.3.\tO critério de julgamento adotado será o de menor preço global, considerado o menor dispêndio para a Administração, nos termos do art. 34 da Lei nº 14.133/2021, e observadas as exigências contidas neste Edital e seus Anexos quanto às especificações do objeto.",
+   "valor_estimado": 1491599.33,
+   "data_publicacao": "2026-12-29T15:10:15",
+   "data_abertura": "2026-12-29T16:00:00",
+   "data_encerramento": "2027-01-14T09:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/05058441000168/2026/146",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PA/Municipio-de-Ananindeua-2182/CPMP-CE-041-2026-2026-529364"
+  },
+  {
    "id": "06553606000130-1-000204/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -35994,6 +36028,40 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39303105001012026"
   },
   {
+   "id": "07954605000160-1-001266/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE FORTALEZA",
+   "uf": "CE",
+   "municipio": "Fortaleza",
+   "categoria": "Pavimentação",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM EXECUÇÃO DAS OBRAS DE TERRAPLANAGEM, DRENAGEM, PAVIMENTAÇÃO E REQUALIFICAÇÃO DE PASSEIOS DAS RUAS CRISTO REI, MARIO MONTENEGRO E OUTRAS DO BAIRRO SIQUEIRA",
+   "valor_estimado": 30743212.69,
+   "data_publicacao": "2026-12-29T13:10:31",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-14T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07954605000160/2026/1266",
+   "link_origem": "https://compras.sepog.fortaleza.ce.gov.br/"
+  },
+  {
+   "id": "07954605000160-1-001268/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE FORTALEZA",
+   "uf": "CE",
+   "municipio": "Fortaleza",
+   "categoria": "Pavimentação",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM EXECUÇÃO DAS OBRAS DE TERRAPLANAGEM, DRENAGEM, PAVIMENTAÇÃO E REQUALIFICAÇÃO DE PASSEIOS DAS RUAS CRISTO REI, MARIO MONTENEGRO E OUTRAS DO BAIRRO SIQUEIRA, NO MUNICÍPIO DE FORTALEZA-CE.",
+   "valor_estimado": 30743212.69,
+   "data_publicacao": "2026-12-29T13:21:10",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-14T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07954605000160/2026/1268",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92774403001592026"
+  },
+  {
    "id": "10635089000116-1-000038/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -36062,6 +36130,23 @@
    "link_origem": "https://licitanet.com.br/sessao/211975"
   },
   {
+   "id": "13809041000175-1-000143/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE JEREMOABO",
+   "uf": "BA",
+   "municipio": "Jeremoabo",
+   "categoria": "Edificações",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE REFORMA DE UNIDADES ESCOLARES DA REDE MUNICIPAL DE ENSINO DE JEREMOABO/BA, A SABER, CRECHE MUNICIPAL SANTA DULCE, ESCOLA MUNICIPAL ALTO DA TAPERA, ESCOLA MUNICIPAL DO CARITÁ, ESCOLA MUNICIPAL LUZIA EULINA SÁ E ESCOLA MUNICIPAL MAJOR ANTONIO MARQUES BRAGA, EM LOTE ÚNICO, compreendendo a execução integral dos serviços definidos no Projeto Básico, planilhas orçamentárias, memória de cálculo, BDI, cronograma físico-financeiro, matriz de riscos e demais anexos técnicos, conforme condições, quantidades e exigências estabelecidas neste instrumento.",
+   "valor_estimado": 3416312.62,
+   "data_publicacao": "2026-12-29T17:08:37",
+   "data_abertura": "2026-12-29T17:08:33",
+   "data_encerramento": "2027-01-14T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/13809041000175/2026/143",
+   "link_origem": "https://licitanet.com.br/sessao/212350"
+  },
+  {
    "id": "18362730000106-1-000025/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -36077,6 +36162,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/18362730000106/2026/25",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/GO/Consorcio-Intermunicipal-de-Desenvolvimento-Basico-e-Ambiental-do-Nordeste-Goiano-CISBAN-5254/PE-07-2026-2026-533697"
+  },
+  {
+   "id": "33457634000127-1-001366/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "POLICIA MILITAR DA BAHIA",
+   "uf": "BA",
+   "municipio": "Salvador",
+   "categoria": "Outros",
+   "objeto": "Serviços comuns e serviços comuns de engenharia",
+   "valor_estimado": 224025.24,
+   "data_publicacao": "2026-12-29T12:18:29",
+   "data_abertura": "2027-01-11T08:00:00",
+   "data_encerramento": "2027-01-14T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/33457634000127/2026/1366",
+   "link_origem": ""
   },
   {
    "id": "33781055000135-1-000016/2027",
@@ -36196,6 +36298,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/04892707002235/2026/73",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39302005001642026"
+  },
+  {
+   "id": "02318396000145-1-000092/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "DEPARTAMENTO MUNICIPAL DE SANEAMENTO URBANO - DEMSUR",
+   "uf": "MG",
+   "municipio": "Muriaé",
+   "categoria": "Outros",
+   "objeto": "Registro de preço para futura e eventual contratação de MICROEMPRESA - ME, EMPRESA DE PEQUENO PORTE - EPP OU EQUIPARADAS para fornecimento parcelado de materiais de ferro, aço e outros materiais utilizado na conservação, reparos e execução de obras realizadas por essa Autarquia.",
+   "valor_estimado": 87584.61,
+   "data_publicacao": "2026-12-29T12:23:22",
+   "data_abertura": "2027-01-04T13:00:00",
+   "data_encerramento": "2027-01-14T12:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/02318396000145/2026/92",
+   "link_origem": ""
   },
   {
    "id": "04217786000154-1-000120/2026",
@@ -37184,6 +37303,23 @@
    "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]htTJ/7RvaNP9S2Sv4_BYRsEUW57/znmQ0x0e/rXrW5cCsMEvN4CfTUjfAsLVXFDn871_CWr3BdwQw/QUHYDPF3WUCzM/3kMF/mzVZxvxyKI="
   },
   {
+   "id": "08944092000170-1-000035/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE TAVARES",
+   "uf": "PB",
+   "municipio": "Tavares",
+   "categoria": "Pavimentação",
+   "objeto": "[Portal de Compras Públicas] - Contratação de 01 (uma) empresa especializada, para prestação de serviços na pavimentação de diversas ruas, no Município de Tavares/PB, conforme Transferência especial de nº 09032026-2-098434",
+   "valor_estimado": 1267189.24,
+   "data_publicacao": "2026-12-29T15:51:56",
+   "data_abertura": "2026-12-29T18:00:00",
+   "data_encerramento": "2027-01-15T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08944092000170/2026/35",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Tavares-1864/CPMP-7-2026-2026-534143"
+  },
+  {
    "id": "18468033000126-1-000342/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -37250,6 +37386,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/46248837000155/2026/4996",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SP/Prefeitura-Municipal-de-Vargem-Grande-do-Sul-2886/PE-159-2026-2026-533945"
+  },
+  {
+   "id": "46523130000100-1-000291/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ITAPECERICA DA SERRA",
+   "uf": "SP",
+   "municipio": "Itapecerica da Serra",
+   "categoria": "Outros",
+   "objeto": "Locação de Caminhões, com Fornecimento de Operador, Combustível, Manutenção Preventiva e Corretiva, Seguro, Encargos Trabalhistas e Demais Insumos Necessários para Execução de Serviços à Zeladoria e Obras Executadas pela Prefeitura de Itapecerica da Serra.",
+   "valor_estimado": 2439275.9,
+   "data_publicacao": "2026-12-14T16:47:48",
+   "data_abertura": "2026-12-15T08:00:00",
+   "data_encerramento": "2027-01-15T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/46523130000100/2026/291",
+   "link_origem": ""
   },
   {
    "id": "82915026000124-1-000098/2026",
@@ -37320,6 +37473,23 @@
    "link_origem": "https://www.gp.srv.br/transparencia_claudia/servlet/licitacoes_v2?1"
   },
   {
+   "id": "01611137000145-1-000045/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE GOIANA",
+   "uf": "MG",
+   "municipio": "Goianá",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA DA PRAÇA DO BAIRRO CASTELO E CALÇAMENTO DA RUA DE ACESSO",
+   "valor_estimado": 174151.77,
+   "data_publicacao": "2026-12-29T12:57:10",
+   "data_abertura": "2026-12-29T08:00:00",
+   "data_encerramento": "2027-01-15T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01611137000145/2026/45",
+   "link_origem": "https://app2.ammlicita.org.br/pesquisa/122844"
+  },
+  {
    "id": "04391512000187-1-000122/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -37386,6 +37556,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/05853163000130/2027/20",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92749503001222027"
+  },
+  {
+   "id": "07598634000137-1-000224/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE SOBRAL",
+   "uf": "CE",
+   "municipio": "Sobral",
+   "categoria": "Edificações",
+   "objeto": "[LICITANET] - Registro de Preços para futura e eventual contratação de empresa especializada na prestação de serviços comuns de engenharia, sem dedicação exclusiva de mão de obra, para Conservação e Manutenção Predial Preventiva e Corretiva dos Edifícios Administrativos do SAAE Sobral, com fornecimento de mão de obra, materiais e peças de reposição, considerando os valores da tabela de serviços e insumos da Tabela SEINFRA 028 – SEM DESONERAÇÃO, SINAPI 08/2026 – SEM DESONERAÇÃO e tabela ORSE 07/2026",
+   "valor_estimado": 1266769.45,
+   "data_publicacao": "2026-12-29T15:53:16",
+   "data_abertura": "2026-12-29T15:53:06",
+   "data_encerramento": "2027-01-15T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07598634000137/2026/224",
+   "link_origem": "https://licitanet.com.br/sessao/212341"
   },
   {
    "id": "07954605000160-1-001153/2026",
@@ -37762,6 +37949,23 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92799603002192026"
   },
   {
+   "id": "08161234000122-1-000102/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE ARES",
+   "uf": "RN",
+   "municipio": "Arês",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa para Execução dos Serviços de Reforma da Quadra Poliesportiva da Comunidade de Patané, zona rural do Município de Arez/RN",
+   "valor_estimado": 588752.9,
+   "data_publicacao": "2026-12-29T20:01:07",
+   "data_abertura": "2026-12-29T20:05:00",
+   "data_encerramento": "2027-01-15T09:29:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08161234000122/2026/102",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Arez-2193/CPMP-6-2026-2026-534184"
+  },
+  {
    "id": "46694139000183-1-001104/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -37932,6 +38136,23 @@
    "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]86//Av1ZzYssKEqMEjLiRlOzthB7d76terun34kkk2xHwjVkNqSAwx1dtmEUJ37j6zYlfMOKJGkL3YdIDNn7GZ/sUhYElZgylnyBoJRpCoA="
   },
   {
+   "id": "92963560000160-1-001708/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PORTO ALEGRE",
+   "uf": "RS",
+   "municipio": "Porto Alegre",
+   "categoria": "Outros",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa para execução de obra de reconstituição na Casa SCFV do CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL GLÓRIA  CRAS GLÓRIA (CEGEB), imóvel situado na Rua Coronel Neves, 555, Bairro Medianeira, em Porto Alegre/RS, para a Secretaria Municipal de Assistência Social.",
+   "valor_estimado": 393376.28,
+   "data_publicacao": "2026-12-29T17:55:31",
+   "data_abertura": "2026-12-29T18:00:00",
+   "data_encerramento": "2027-01-15T09:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/92963560000160/2026/1708",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Porto-Alegre-206/CPMP-78-2026-2026-534178"
+  },
+  {
    "id": "01613513000130-1-000029/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -38000,6 +38221,23 @@
    "link_origem": ""
   },
   {
+   "id": "09073685000170-1-000013/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE GURJAO",
+   "uf": "PB",
+   "municipio": "Gurjão",
+   "categoria": "Saneamento",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ABASTECIMENTO DE ÁGUA ATRAVÉS DE CARRO PIPA",
+   "valor_estimado": 546000.0,
+   "data_publicacao": "2026-12-29T17:03:14",
+   "data_abertura": "2026-12-29T17:03:11",
+   "data_encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/09073685000170/2026/13",
+   "link_origem": "https://licitanet.com.br/sessao/212381"
+  },
+  {
    "id": "13266325000162-1-000177/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -38015,6 +38253,40 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/13266325000162/2026/177",
    "link_origem": ""
+  },
+  {
+   "id": "13937032000160-1-003321/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "ESTADO DA BAHIA",
+   "uf": "BA",
+   "municipio": "Salvador",
+   "categoria": "Edificações",
+   "objeto": "Contratação do servicço de manutenção predial com dedicação exclusiva de mão de obra para o CPE",
+   "valor_estimado": 224025.12,
+   "data_publicacao": "2026-12-29T18:31:03",
+   "data_abertura": "2027-01-11T08:00:00",
+   "data_encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/13937032000160/2026/3321",
+   "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1106059"
+  },
+  {
+   "id": "17176399000169-1-000061/2026",
+   "fonte": "PNCP",
+   "modalidade": "Dispensa",
+   "orgao": "SUPERINTENDENCIA DOS SERVICOS PENITENCIARIOS",
+   "uf": "RS",
+   "municipio": "Porto Alegre",
+   "categoria": "Outros",
+   "objeto": "Contratação emergencial de empresa especializada para prestação de serviços\r\ncontinuados de limpeza, conservação e copeiragem, com dedicação exclusiva de mão de\r\nobra e fornecimento dos materiais, equipamentos, utensílios, uniformes e EPIs\r\nnecessários à perfeita execução dos serviços, a ser executada por um total de vinte e um\r\n(21) postos de trabalho, sendo vinte (20) de “Auxiliar de Limpeza” e um (01) de “Copeiro”,\r\nnas dependências da Polícia Penal localizadas exclusivamente na cidade de Porto\r\nAlegre/RS.",
+   "valor_estimado": 1808683.68,
+   "data_publicacao": "2026-12-29T14:31:04",
+   "data_abertura": "2026-12-29T14:30:00",
+   "data_encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/17176399000169/2026/61",
+   "link_origem": "https://www.compras.rs.gov.br/editais/9291_2026/361089"
   },
   {
    "id": "22306987000100-1-000376/2026",
@@ -38034,6 +38306,23 @@
    "link_origem": ""
   },
   {
+   "id": "28531762000133-1-000118/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ARARUAMA",
+   "uf": "RJ",
+   "municipio": "Araruama",
+   "categoria": "Saneamento",
+   "objeto": "[LICITANET] - Prestação de serviços especializados de limpeza, sucção, hidrojateamento e desobstrução das redes de drenagem urbana, galerias pluviais, poços de visita, caixas de gordura, tubulações e demais dispositivos integrantes dos sistemas de escoamento de águas pluviais e das estruturas de esgotamento sanitário sob responsabilidade do Município de Araruama, mediante disponibilização de caminhões combinados do tipo Vácuo/Sewer-Jet, equipamentos de sucção e alta pressão, equipe operacional, ferramentas, combustíveis, insumos, manutenção e demais recursos necessários à adequada execução dos serviços.",
+   "valor_estimado": 4297167.36,
+   "data_publicacao": "2026-11-12T08:29:38",
+   "data_abertura": "2026-12-29T19:10:17",
+   "data_encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/28531762000133/2026/118",
+   "link_origem": "https://licitanet.com.br/sessao/207778"
+  },
+  {
    "id": "29131075000193-1-000525/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -38046,9 +38335,26 @@
    "data_publicacao": "2026-12-28T09:47:58",
    "data_abertura": "2026-12-28T10:00:00",
    "data_encerramento": "2027-01-15T10:00:00",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/29131075000193/2026/525",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98585303005502026"
+  },
+  {
+   "id": "43076702000161-1-000003/2027",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+   "uf": "SP",
+   "municipio": "São Paulo",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa especializada para execução de serviços de engenharia para recomposição do 1º andar do Edifício Grande São Paulo, situado à Rua Líbero Badaró, nº 425, Centro, São Paulo - SP, pelo período de 90 (noventa) dias corridos, conforme edital e seus anexos.",
+   "valor_estimado": 0,
+   "data_publicacao": "2026-12-09T00:17:22",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/43076702000161/2027/3",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509905000012027"
   },
   {
    "id": "44837524000107-1-000076/2026",
@@ -38255,6 +38561,23 @@
    "link_origem": ""
   },
   {
+   "id": "08753385000170-1-000029/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "CONSORCIO PUBLICO PARA DESENVOLVIMENTO DO ALTO PARAOPEBA",
+   "uf": "MG",
+   "municipio": "Conselheiro Lafaiete",
+   "categoria": "Pavimentação",
+   "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada na execução, sob demanda, de obras e serviços padronizados destinados à melhoria da infraestrutura viária urbana e rural, compreendendo pavimentação em calçamento intertravado de concreto, drenagem pluvial, contenções padronizadas e serviços complementares, com fornecimento de materiais, equipamentos e mão de obra para atender aos municípios consorciados.",
+   "valor_estimado": 152744878.49,
+   "data_publicacao": "2026-12-29T18:32:56",
+   "data_abertura": "2026-12-29T18:00:00",
+   "data_encerramento": "2027-01-15T12:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08753385000170/2026/29",
+   "link_origem": ""
+  },
+  {
    "id": "01612500000147-1-000056/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -38355,6 +38678,40 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/82928656000133/2026/362",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SC/Prefeitura-Municipal-de-Tubarao-303/CPMP-CE27-2026-2026-533190"
+  },
+  {
+   "id": "82939448000130-1-000290/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE IBICARE",
+   "uf": "SC",
+   "municipio": "Ibicaré",
+   "categoria": "Saneamento",
+   "objeto": "Contratação de empresa(s) para execução de serviços de recuperação corretiva da infraestrutura viária municipal de Ibicaré/SC, em três trechos afetados pelas chuvas intensas e enxurradas de 11 de setembro de 2026, correspondentes aos Objetos 02, 03 e 04 do Plano de Trabalho Simplificado. O escopo compreende desobstrução, intervenções localizadas em taludes e bordos de pista, drenagem, contenção, recomposição de aterro, regularização e revestimento primário, desmonte mecânico de rocha e proteção lateral, conforme as necessidades de cada localidade.",
+   "valor_estimado": 498033.13,
+   "data_publicacao": "2026-12-29T14:03:38",
+   "data_abertura": "2026-12-23T17:00:00",
+   "data_encerramento": "2027-01-15T13:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/82939448000130/2026/290",
+   "link_origem": ""
+  },
+  {
+   "id": "82939448000130-1-000291/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE IBICARE",
+   "uf": "SC",
+   "municipio": "Ibicaré",
+   "categoria": "Saneamento",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa(s) para execução de serviços de recuperação corretiva da infraestrutura viária municipal de Ibicaré/SC, em três trechos afetados pelas chuvas intensas e enxurradas de 11 de setembro de 2026, correspondentes aos Objetos 02, 03 e 04 do Plano de Trabalho Simplificado. O escopo compreende desobstrução, intervenções localizadas em taludes e bordos de pista, drenagem, contenção, recomposição de aterro, regularização e revestimento primário, desmonte mecânico de rocha e proteção lateral, conforme as necessidades de cada localidade.",
+   "valor_estimado": 498033.13,
+   "data_publicacao": "2026-12-29T14:08:04",
+   "data_abertura": "2026-12-29T14:15:00",
+   "data_encerramento": "2027-01-15T13:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/82939448000130/2026/291",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SC/Prefeitura-Municipal-de-Ibicare-1783/PE-PE91-2026-2026-534104"
   },
   {
    "id": "83102285000107-1-000007/2027",
@@ -38627,6 +38984,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/01746653000187/2026/14",
    "link_origem": ""
+  },
+  {
+   "id": "11358116000113-1-000140/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SERTANIA",
+   "uf": "PE",
+   "municipio": "Sertânia",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA DA QUADRA POLIESPORTIVA LOCALIZADA NO POVOADO RIO DA BARRA, NO MUNICÍPIO DE SERTÂNIA - PE",
+   "valor_estimado": 386882.19,
+   "data_publicacao": "2026-12-22T10:07:46",
+   "data_abertura": "2026-12-22T08:00:00",
+   "data_encerramento": "2027-01-18T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/11358116000113/2026/140",
+   "link_origem": "http://www.portaldesertania.com.br"
   },
   {
    "id": "27142702000166-1-000427/2026",
@@ -39037,6 +39411,23 @@
    "link_origem": "https://licitanet.com.br/sessao/211746"
   },
   {
+   "id": "32113845000180-1-000005/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "CONSORCIO INTERMUNICIPAL DE INFRAESTRUTURA RODOVIARIA DA AMESC - CINFRA",
+   "uf": "SC",
+   "municipio": "Turvo",
+   "categoria": "Pavimentação",
+   "objeto": "Aquisição de peças e serviços de mão de obra (in loco) para atender as necessidades da Usina de Asfalto do Consórcio Intermunicipal de Infraestrutura Rodoviária da Ames - Cinfra: Usina - marca: Margui - modelo SRUA 20740 - capacidade 20/40ton/hr - ano de fabricação 2018, conforme especificações constantes do Termo de Referência e demais documentos e anexos que integram o edital.",
+   "valor_estimado": 1313095.78,
+   "data_publicacao": "2026-12-29T15:04:11",
+   "data_abertura": "2026-12-30T07:00:00",
+   "data_encerramento": "2027-01-18T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/32113845000180/2026/5",
+   "link_origem": ""
+  },
+  {
    "id": "46643466000106-1-001328/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -39103,6 +39494,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/80880107000100/2026/126",
    "link_origem": ""
+  },
+  {
+   "id": "90256652000184-1-000184/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE IMBE",
+   "uf": "RS",
+   "municipio": "Imbé",
+   "categoria": "Edificações",
+   "objeto": "Contratação de empresa especializada na execução de serviços de engenharia visando construção de Quadra de Futebol do tipo Society.",
+   "valor_estimado": 742777.6,
+   "data_publicacao": "2026-12-02T00:00:57",
+   "data_abertura": "2026-12-02T08:00:00",
+   "data_encerramento": "2027-01-18T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/90256652000184/2026/184",
+   "link_origem": "https://pregaobanrisul.com.br/editais/0004_2026/358902"
   },
   {
    "id": "70946009000175-1-000558/2026",
@@ -39241,6 +39649,23 @@
    "link_origem": "http://precodereferencia.m2atecnologia.com.br/c/-mm2Fld4Tr-LjLnNJp6-xw.EsZGwDbqSBaz/"
   },
   {
+   "id": "07963861000114-1-000094/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PACATUBA",
+   "uf": "CE",
+   "municipio": "Pacatuba",
+   "categoria": "Edificações",
+   "objeto": "Contratação de Empresa Especializada em Engenharia para a Execução das Obras de Construção de um Centro de Educação Infantil – Tipo 1 (Creche e Pré-Escola), localizada na Rua Clóvis de Castro, s/nº, no bairro Vila da Mata, no município de Pacatuba/CE.",
+   "valor_estimado": 6018306.01,
+   "data_publicacao": "2026-12-29T12:34:05",
+   "data_abertura": "2026-12-29T16:01:00",
+   "data_encerramento": "2027-01-18T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07963861000114/2026/94",
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]duYQbXc8d9KWJrJmWIOVAS1ywjmXzlh6K7ubud6ML0nuCIY4_dt_UdW2SLB7CGWD9ly1rfOStpgzZ95/smKvXmR/0LmWs2DcDwnpphFbl3E="
+  },
+  {
    "id": "19116243000118-1-000138/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -39256,6 +39681,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/19116243000118/2026/138",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/MG/Servico-Autonomo-de-Agua-e-Esgoto-Saae-de-Bocaiuva-5525/RPE-043-2026-2026-533715"
+  },
+  {
+   "id": "60009036000168-1-000003/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "FUNDO MUNICIPAL DE CULTURA",
+   "uf": "GO",
+   "municipio": "Niquelândia",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA DESTINADOS A REFORMA DO CENTRO CULTURAL JOSÉ ERMÍRIO DE MORAIS, LOCALIZADO NA PRAÇA DA MATRIZ, ESQUINA COMA RUA ITABAIANA, QD. P LT. 01, SETOR CENTRAL II, EM NIQUELÂNDIA - GO.",
+   "valor_estimado": 209981.36,
+   "data_publicacao": "2026-12-29T19:48:19",
+   "data_abertura": "2026-12-30T00:00:00",
+   "data_encerramento": "2027-01-18T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/60009036000168/2026/3",
+   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]M_vZTVt_3WGwURqJTTk1JMvP14f0u7P8krmZGdTTQki7Ju4JHPe4I73Li7S9o0lf_H0NFYmQOvsmX9g9jqNxBQ8C06X5hk8ieRCt1n1lbI8="
   },
   {
    "id": "81531162000158-1-000292/2026",
@@ -39477,6 +39919,40 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/06553622000123/2026/39",
    "link_origem": "https://licitanet.com.br/sessao/210577"
+  },
+  {
+   "id": "08079915000146-1-000061/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SAO PEDRO",
+   "uf": "RN",
+   "municipio": "São Pedro",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DA REFORMA DA ESCOLA MUNICIPAL LUIZ VARELA, NO MUNICÍPIO DE SÃO PEDRO/RN",
+   "valor_estimado": 254429.14,
+   "data_publicacao": "2026-12-29T17:38:43",
+   "data_abertura": "2027-01-04T09:00:00",
+   "data_encerramento": "2027-01-18T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08079915000146/2026/61",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Sao-Pedro-1913/CPMP-004-2026-2026-534172"
+  },
+  {
+   "id": "08079915000146-1-000062/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SAO PEDRO",
+   "uf": "RN",
+   "municipio": "São Pedro",
+   "categoria": "Edificações",
+   "objeto": "Contratação de empresa especializada na execução da reforma da Escola Municipal Luiz Varela, no Município de São Pedro/RN, com fornecimento de mão de obra, materiais, equipamentos e demais insumos necessários, conforme projetos, memorial descritivo, planilha orçamentária e demais peças técnicas.",
+   "valor_estimado": 254429.14,
+   "data_publicacao": "2026-12-29T17:44:55",
+   "data_abertura": "2027-01-04T09:00:00",
+   "data_encerramento": "2027-01-18T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08079915000146/2026/62",
+   "link_origem": ""
   },
   {
    "id": "08778268000160-1-000004/2027",
@@ -39783,6 +40259,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/50290931000140/2026/176",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92546305001382026"
+  },
+  {
+   "id": "76105550000137-1-000147/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE MANDIRITUBA",
+   "uf": "PR",
+   "municipio": "Mandirituba",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO, REFORMA E REABILITAÇÃO DA EDIFICAÇÃO DA ESCOLA MUNICIPAL RURAL (ERM) FRANCISCO ARI CLAUDINO, NA LOCALIDADE DO FULA, NO MUNICÍPIO DE MANDIRITUBA, COM FORNECIMENTO DE MÃO DE OBRA, MATERIAIS, EQUIPAMENTOS, FERRAMENTAS E DEMAIS INSUMOS NECESSÁRIOS À EXECUÇÃO DOS SERVIÇOS, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO.",
+   "valor_estimado": 350670.08,
+   "data_publicacao": "2026-12-29T15:13:36",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-18T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/76105550000137/2026/147",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45597803001632026"
   },
   {
    "id": "82777301000190-1-000335/2026",
@@ -40159,6 +40652,23 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92799605000042027"
   },
   {
+   "id": "18428839000190-1-000244/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE UBERABA",
+   "uf": "MG",
+   "municipio": "Uberaba",
+   "categoria": "Edificações",
+   "objeto": "A PRESENTE CONTRATAÇÃO TEM POR OBJETO A EXECUÇÃO DE OBRA DE REFORMA E REVITALIZAÇÃO DA PRAÇA MAURÍCIO ANTÔNIO, LOCALIZADA NA RUA JOSÉ MANOEL FERREIRA , BAIRRO TUTUNAS, NO MUNICÍPIO DE UBERABA/MG.",
+   "valor_estimado": 114185.23,
+   "data_publicacao": "2026-12-29T15:59:33",
+   "data_abertura": "2026-12-23T16:00:00",
+   "data_encerramento": "2027-01-18T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18428839000190/2026/244",
+   "link_origem": ""
+  },
+  {
    "id": "29138344000143-1-000357/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -40380,6 +40890,23 @@
    "link_origem": ""
   },
   {
+   "id": "87896874000157-1-000384/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ALEGRETE",
+   "uf": "RS",
+   "municipio": "Alegrete",
+   "categoria": "Outros",
+   "objeto": "Contratacao de empresa especializada para a execucao da obra de readequacao e troca de mobiliario do Laboratorio Municipal de Analises  conforme especificacoes  condicoes e exigencias estabelecidos neste documento.",
+   "valor_estimado": 130595.57,
+   "data_publicacao": "2026-12-29T13:16:12",
+   "data_abertura": "2026-12-29T13:00:00",
+   "data_encerramento": "2027-01-18T13:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/87896874000157/2026/384",
+   "link_origem": " "
+  },
+  {
    "id": "00508903000188-1-000035/2027",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -40514,6 +41041,57 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/04892707000100/2026/163",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39300303002392026"
+  },
+  {
+   "id": "76288760000108-1-000405/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ROLANDIA",
+   "uf": "PR",
+   "municipio": "Rolândia",
+   "categoria": "Edificações",
+   "objeto": "A presente licitacao tem por objeto de registro de precos para eventual contratacao de empresa especializada na elaboracao de projetos de combate a incendio para eventos  locacao de toda a sinalizacao necessaria  bem como prestacao de servicos de montagem  desmontagem e plantao de eletricista para instalacoes eletricas em eventos promovidos pelo Municipio.",
+   "valor_estimado": 599845.0,
+   "data_publicacao": "2026-12-29T17:30:01",
+   "data_abertura": "2026-12-29T13:00:00",
+   "data_encerramento": "2027-01-18T15:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/76288760000108/2026/405",
+   "link_origem": " "
+  },
+  {
+   "id": "76288760000108-1-000406/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ROLANDIA",
+   "uf": "PR",
+   "municipio": "Rolândia",
+   "categoria": "Edificações",
+   "objeto": "A presente licitação tem por objeto de registro de preços para eventual contratação de empresa especializada na elaboração de projetos de combate a incêndio para eventos, locação de toda a sinalização necessária, bem como prestação de serviços de montagem, desmontagem e plantão de eletricista para instalações elétricas em eventos promovidos pelo Município.",
+   "valor_estimado": 599845.0,
+   "data_publicacao": "2026-12-29T17:38:34",
+   "data_abertura": "2026-12-29T13:00:00",
+   "data_encerramento": "2027-01-18T15:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/76288760000108/2026/406",
+   "link_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50533"
+  },
+  {
+   "id": "82777244000140-1-000078/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PRESIDENTE CASTELO BRANCO",
+   "uf": "SC",
+   "municipio": "Presidente Castello Branco",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - Construção de cobertura de via pública (Rua Coberta), em concreto armado, com cobertura em estrutura metálica, com área total de 688,64 m², localizada na Travessa Zeferino Matiolo, na região central do Município de Presidente Castello Branco/SC, conforme projetos, memorial descritivo, planilhas orçamentárias, cronograma físico-financeiro e demais documentos integrantes do edital.",
+   "valor_estimado": 2196551.76,
+   "data_publicacao": "2026-12-29T15:30:26",
+   "data_abertura": "2026-12-29T17:00:00",
+   "data_encerramento": "2027-01-19T07:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/82777244000140/2026/78",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SC/Prefeitura-Municipal-de-Presidente-Castello-Branco-890/CPMP-122-2026-2026-534128"
   },
   {
    "id": "01613853000161-1-000162/2026",
@@ -40686,6 +41264,23 @@
    "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]vrsW/3NcOTz6FMKv2VlyyGXJaNJ8rrTW9kEEKDokzX8duL60cMa4EcEn45uRrY6lFdnTPb9diYT7_DI1x3vGfniqVh89kiKnvbof70UVWlE="
   },
   {
+   "id": "45663556000104-1-000133/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE CASTILHO",
+   "uf": "SP",
+   "municipio": "Castilho",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa especializada em engenharia para execução de obra de reforma e ampliação das instalações da Central de Ambulância, localizada no Centro Integrado de Saúde – CIS, situado na Avenida Dr. Getúlio Vargas, nº 360, Centro, Castilho/SP, compreendendo o fornecimento de materiais, equipamentos e mão de obra necessários à construção de dois sanitários acessíveis, com acesso independente das dependências internas de trabalho da Central de Ambulância.",
+   "valor_estimado": 141000.0,
+   "data_publicacao": "2026-12-29T15:55:35",
+   "data_abertura": "2027-01-04T08:00:00",
+   "data_encerramento": "2027-01-19T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/45663556000104/2026/133",
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]yg7ILbBG9SqGT8h2etot8016UbOHS6UmjiGzsvwIdrT7636FnEwZGgoO98AVGjxk3uc6okIoaVGk2scK5XypJezts5f5lWFzpmz8Mqo/uyU="
+  },
+  {
    "id": "45774064000188-1-000001/2027",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -40735,6 +41330,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/65042855000120/2026/119",
    "link_origem": "http://www.compraspotim.com.br"
+  },
+  {
+   "id": "76172907000108-1-000259/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PITANGA",
+   "uf": "PR",
+   "municipio": "Pitanga",
+   "categoria": "Pavimentação",
+   "objeto": "Contratação de empresa especializada para a execução de serviços de recapeamento, pavimentação asfáltica e sinalização viária horizontal e vertical na Avenida Universitária Amália Mendes Ziegmann, na Rua 7 de Setembro, Rua 10 de Abril e Rua São Josafat no Município de Pitanga/PR, conforme projetos de engenharia, memoriais descritivos, especificações técnicas e planilhas orçamentárias elaborados pela Administração Municipal, visando atender às necessidades da Secretaria Municipal de Obras, Infraestrutura e Urbanismo.",
+   "valor_estimado": 3396255.35,
+   "data_publicacao": "2026-12-29T11:52:34",
+   "data_abertura": "2026-12-28T17:00:00",
+   "data_encerramento": "2027-01-19T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/76172907000108/2026/259",
+   "link_origem": ""
   },
   {
    "id": "80888688000127-1-000078/2026",
@@ -41281,6 +41893,23 @@
    "link_origem": ""
   },
   {
+   "id": "00003848000174-1-000035/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE FIGUEIROPOLIS",
+   "uf": "TO",
+   "municipio": "Figueirópolis",
+   "categoria": "Pavimentação",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para execução de obra de recapeamento asfáltico em Tratamento Superficial Duplo (TSD) com capa selante, drenagem superficial, meio-fio, calçadas acessíveis e sinalização horizontal e vertical em vias públicas de Figueirópolis/TO, conforme projeto de engenharia e anexos.",
+   "valor_estimado": 577152.01,
+   "data_publicacao": "2026-12-29T12:56:37",
+   "data_abertura": "2026-12-29T13:00:00",
+   "data_encerramento": "2027-01-19T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/00003848000174/2026/35",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/TO/Prefeitura-Municipal-de-Figueiropolis-3493/CPMP-03-2026-2026-534085"
+  },
+  {
    "id": "00394502000144-1-017721/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -41349,6 +41978,23 @@
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Curral-de-Dentro-2200/CPMP-068-2026-2026-532889"
   },
   {
+   "id": "02334933000140-1-000003/2027",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE ALTO DAS VERTENTES",
+   "uf": "MG",
+   "municipio": "Ressaquinha",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa especializada para a execução de obra de construção de estrutura de apoio operacional para abrigo, guarda e manutenção das unidades móveis de vacinação (Vacimóveis) e acessórios do “Zé Gotinha”, sob o regime de empreitada por preço global.",
+   "valor_estimado": 682855.58,
+   "data_publicacao": "2026-12-29T14:26:29",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-19T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/02334933000140/2027/3",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92765803000032027"
+  },
+  {
    "id": "03214145000183-1-000105/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -41415,6 +42061,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/10121515000101/2026/65",
    "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]OYqspz8VV7wkuM4NwbLeVz_aHGverZQFlt4J_bPie70AxSrshtpPFdlBopoRXVzLg05V0sDKZOuE0y33D_/SvCq2BUURvy0NQ_zZ1rrXBAU="
+  },
+  {
+   "id": "10358182000120-1-000024/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SANTA MARIA DA BOA VISTA",
+   "uf": "PE",
+   "municipio": "Santa Maria da Boa Vista",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa para execução de obras e serviços de engenharia relativos à Recuperação e Melhoramento das Estradas Vicinais da Acauã e do Projeto Fulgêncio (trechos 1,2,3,4,5 e 6) do Município de Santa Maria da Boa Vista/PE, vinculado ao Contrato de Financiamento – FINISA n.º 0624329-70, conforme termo de referência, projetos, memorial descritivo, planilha orçamentária, cronograma físico financeiro, ART e demais documentos complementares",
+   "valor_estimado": 9060133.84,
+   "data_publicacao": "2026-12-29T14:53:06",
+   "data_abertura": "2027-01-04T09:00:00",
+   "data_encerramento": "2027-01-19T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/10358182000120/2026/24",
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]RicqMbb6bpeEFZRNx63I9Qse3ib_Wc88Sapz6Fqq9WDq2rK/ESOYknrFusihMCkKRg_9A/uAz1D5_M/4N_INIT7n_3klb7cDPkKMV3w90kM="
   },
   {
    "id": "13606702000165-1-000040/2026",
@@ -41499,6 +42162,23 @@
    "data_encerramento": "2027-01-19T09:00:00",
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/44927267000102/2026/108",
+   "link_origem": ""
+  },
+  {
+   "id": "46177523000109-1-000325/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SAO VICENTE",
+   "uf": "SP",
+   "municipio": "São Vicente",
+   "categoria": "Outros",
+   "objeto": "Execução de obras de reurbanização parcial do canteiro central da Av. Dr. Esmeraldo S. Tarquínio de Campos Filho, trecho compreendido entre a Rua Antônio Ribeiro Franco e a Rua Adão de Jesus Cardoso – Parque das Bandeiras",
+   "valor_estimado": 1144606.66,
+   "data_publicacao": "2026-12-29T17:04:43",
+   "data_abertura": "2026-12-30T17:00:00",
+   "data_encerramento": "2027-01-19T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/46177523000109/2026/325",
    "link_origem": ""
   },
   {
@@ -41706,6 +42386,23 @@
    "link_origem": "https://licitanet.com.br/sessao/212299"
   },
   {
+   "id": "87866745000116-1-000584/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE VACARIA",
+   "uf": "RS",
+   "municipio": "Vacaria",
+   "categoria": "Edificações",
+   "objeto": "Execucao de obra de reforma do Mercado Publico Municipal de Vacaria RS",
+   "valor_estimado": 1203881.7,
+   "data_publicacao": "2026-12-29T15:04:18",
+   "data_abertura": "2026-12-29T14:00:00",
+   "data_encerramento": "2027-01-19T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/87866745000116/2026/584",
+   "link_origem": " "
+  },
+  {
    "id": "18128207000101-1-000325/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -41840,6 +42537,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/03650060000148/2026/24",
    "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1103874"
+  },
+  {
+   "id": "04092672000125-1-000823/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE JI-PARANA",
+   "uf": "RO",
+   "municipio": "Ji-Paraná",
+   "categoria": "Saneamento",
+   "objeto": "Contratação de empresa especializada para prestação de serviços técnicos de Gestão Patrimonial, visando à regularização, modernização, atualização e fortalecimento dos controles patrimoniais do Município de Ji-Paraná/RO, mediante execução integrada de diagnóstico patrimonial, inventário físico de bens móveis e imóveis, saneamento cadastral, conciliação físico-contábil, avaliação, reavaliação e depreciação patrimonial, (CONTINUAÇÃO ANEXO II).",
+   "valor_estimado": 2272781.08,
+   "data_publicacao": "2026-12-29T14:25:59",
+   "data_abertura": "2026-12-30T08:30:00",
+   "data_encerramento": "2027-01-19T09:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04092672000125/2026/823",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98000505002402026"
   },
   {
    "id": "04092706000181-1-000280/2026",
@@ -42097,6 +42811,40 @@
    "link_origem": "http://www.licitateresopolis.com.br"
   },
   {
+   "id": "37115342000167-1-000101/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MINISTERIO DOS TRANSPORTES",
+   "uf": "DF",
+   "municipio": "Brasília",
+   "categoria": "Edificações",
+   "objeto": "Contratação de serviços de vidraçaria, com fornecimento, instalação , substituição e remoção de vidros (comuns, temperados e laminados), espelhos e aplicação de películas e acessórios, com disponibilização de toda a mão de obra, materiais e equipamentos necessários, para suprir as necessidades das edificações sob gestão do Ministério dos Transportes em Brasília – DF",
+   "valor_estimado": 2762490.0,
+   "data_publicacao": "2026-12-10T04:00:10",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-19T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/37115342000167/2026/101",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39000405000262026"
+  },
+  {
+   "id": "42498733000148-1-000280/2027",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE RIO DE JANEIRO",
+   "uf": "RJ",
+   "municipio": "Rio de Janeiro",
+   "categoria": "Outros",
+   "objeto": "Prestação de serviços comuns de engenharia, de natureza contínua, para a realização de pesquisas de tráfego no Município do Rio de Janeiro, pelo prazo de 24 (vinte e quatro) meses, devidamente descritos, caracterizados e especificados neste Edital e no Termo de Referência, na forma da lei. ",
+   "valor_estimado": 4561077.12,
+   "data_publicacao": "2026-12-29T16:21:38",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-19T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/42498733000148/2027/280",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98600105005742027"
+  },
+  {
    "id": "46392122000171-1-000002/2027",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -42199,6 +42947,23 @@
    "link_origem": ""
   },
   {
+   "id": "16725392000196-1-000158/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ALVINOPOLIS",
+   "uf": "MG",
+   "municipio": "Alvinópolis",
+   "categoria": "Outros",
+   "objeto": "Contratação de empresa visando o fornecimento de ferragens para atender a Secretaria Municipal de Obras do Município de Alvinópolis.",
+   "valor_estimado": 14907.21,
+   "data_publicacao": "2026-12-29T11:51:19",
+   "data_abertura": "2026-12-29T07:00:00",
+   "data_encerramento": "2027-01-19T12:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/16725392000196/2026/158",
+   "link_origem": "https://app2.ammlicita.org.br/pesquisa/122828"
+  },
+  {
    "id": "29178233000160-1-000225/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -42282,6 +43047,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/24851511000185/2026/600",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/TO/Prefeitura-Municipal-de-Palmas-89/CPTP-017-2026-2026-527109"
+  },
+  {
+   "id": "01612770000158-1-000079/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE RIACHAO",
+   "uf": "PB",
+   "municipio": "Riachão",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA DAR CONTINUIDADE A CONSTRUÇÃO DE CRECHE TIPO - B - PADRÃO FNDE, NO MUNICÍPIO DE RIACHÃO/PB",
+   "valor_estimado": 2154390.64,
+   "data_publicacao": "2026-12-29T16:50:56",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-19T13:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01612770000158/2026/79",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Riachao-3008/CPMP-4-2026-2026-534164"
   },
   {
    "id": "82909409000190-1-000240/2026",
@@ -42384,6 +43166,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/44660272000193/2027/3",
    "link_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50512"
+  },
+  {
+   "id": "08939936000194-1-000013/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE COREMAS",
+   "uf": "PB",
+   "municipio": "Coremas",
+   "categoria": "Edificações",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa de engenharia especializada para execução da obra de construção complementar da Creche – Escola Proinfância Tipo 1, no Município de Coremas/PB.",
+   "valor_estimado": 2222860.83,
+   "data_publicacao": "2026-10-20T09:42:50",
+   "data_abertura": "2026-12-29T23:59:00",
+   "data_encerramento": "2027-01-19T23:59:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/08939936000194/2026/13",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Coremas-1727/CPMP-1004-2026-2026-519573"
   },
   {
    "id": "18409219000104-1-000002/2026",
@@ -42673,6 +43472,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/76208487000164/2026/423",
    "link_origem": ""
+  },
+  {
+   "id": "76282656000106-1-000014/2027",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE MARINGA",
+   "uf": "PR",
+   "municipio": "Maringá",
+   "categoria": "Outros",
+   "objeto": "Registro de preços para contratação de empresa especializada para prestação, sob demanda, de serviços técnicos de Engenharia de Segurança e Medicina do Trabalho, para elaboração, atualização, revisão, compatibilização técnica e estruturação de informações relativas aos programas e documentos de Saúde e Segurança do Trabalho – SST, destinados à Prefeitura do Município de Maringá , abrangendo os respectivos estabelecimentos, unidades, ambientes de trabalho, cargos, funções e Grupos Homogêneos",
+   "valor_estimado": 1342628.37,
+   "data_publicacao": "2026-12-29T13:51:24",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-20T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/76282656000106/2027/14",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105003232027"
   },
   {
    "id": "83009894000108-1-000147/2026",
@@ -43047,6 +43863,40 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/18314609000109/2026/80",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/119738"
+  },
+  {
+   "id": "18428839000190-1-000242/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE UBERABA",
+   "uf": "MG",
+   "municipio": "Uberaba",
+   "categoria": "Edificações",
+   "objeto": "A PRESENTE CONTRATAÇÃO TEM POR OBJETO A EXECUÇÃO DE OBRA DE REFORMA E REVITALIZAÇÃO DA PRAÇA PRISCILA MENDES, LOCALIZADA NA RUA FRANCISCO RITA DA COSTA , BAIRRO TUTUNAS, NO MUNICÍPIO DE UBERABA/MG.",
+   "valor_estimado": 163022.0,
+   "data_publicacao": "2026-12-29T14:44:42",
+   "data_abertura": "2026-12-23T16:00:00",
+   "data_encerramento": "2027-01-20T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18428839000190/2026/242",
+   "link_origem": ""
+  },
+  {
+   "id": "24179426000112-1-000120/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE LAMIM",
+   "uf": "MG",
+   "municipio": "Lamim",
+   "categoria": "Outros",
+   "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO DE AQUISIÇÃO DE MATERIAIS PRÉ-MOLDADOS PARA ATENDER AS DEMANDAS DA SECRETARIA DE OBRAS.",
+   "valor_estimado": 542960.68,
+   "data_publicacao": "2026-12-29T12:47:44",
+   "data_abertura": "2026-12-29T09:00:00",
+   "data_encerramento": "2027-01-20T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24179426000112/2026/120",
+   "link_origem": "https://app2.licitardigital.com.br/pesquisa/122907"
   },
   {
    "id": "24772162000106-1-000208/2026",
@@ -43678,6 +44528,40 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92649505003082026"
   },
   {
+   "id": "45771474000175-1-000023/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+   "uf": "SP",
+   "municipio": "Rio das Pedras",
+   "categoria": "Saneamento",
+   "objeto": "Objeto: Registro de Preços para a contratação de empresa especializada para prestação de serviços de manutenção preventiva e corretiva, mecânica, elétrica e eletrônica, destinados aos veículos, máquinas e equipamentos pertencentes ou sob responsabilidade do Serviço Autônomo de Água e Esgoto – SAAE de Rio das Pedras/SP mediante remuneração por hora técnica efetivamente executada, conforme a especialidade correspondente, durante o exercício de 2027, de acordo com o edital e seus anexos.",
+   "valor_estimado": 357275.0,
+   "data_publicacao": "2026-12-29T12:09:42",
+   "data_abertura": "2027-01-05T00:00:00",
+   "data_encerramento": "2027-01-20T13:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/45771474000175/2026/23",
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]rbYCKLqhENOpKdpmx4rb8Fk/Kw_QdDpslgx97FeqjJ7ePGJZPowfC7eRntwpXLXKfe0qcWdXGDbjLnm/W_3SiMMKHH7jkzyHoOMqbvViDz0="
+  },
+  {
+   "id": "45771474000175-1-000026/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+   "uf": "SP",
+   "municipio": "Rio das Pedras",
+   "categoria": "Saneamento",
+   "objeto": "Objeto: Registro de Preços para a contratação de empresa especializada para a prestação de serviços de coleta e realização de análises laboratoriais de amostras de efluentes da Estação de Tratamento de Esgoto ETE do Municipio de Rio das Pedras/SP, contemplando os pontos de entrada e saída do tratamento, com freqüência semanal, pelo período de 12 (doze) meses.Unidade Requisitante: Superintendência.",
+   "valor_estimado": 192040.42,
+   "data_publicacao": "2026-12-29T15:11:49",
+   "data_abertura": "2026-12-29T15:12:00",
+   "data_encerramento": "2027-01-20T13:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/45771474000175/2026/26",
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]FZMxUQZl6vsE54JhS6QuGdR_rgMgn0H1yMqWQnKubOpq/RzADW55uu2CKpzawaQ1JSkZLZ1rUZxE24/jEITW8ZJumlp7aOsO69Vj8MrJdlk="
+  },
+  {
    "id": "88254883000107-1-000192/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -44134,6 +45018,23 @@
    "data_encerramento": "2027-01-21T08:30:01",
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/83102277000152/2026/557",
+   "link_origem": ""
+  },
+  {
+   "id": "18241349000180-1-000202/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SAO SEBASTIAO DO PARAISO",
+   "uf": "MG",
+   "municipio": "São Sebastião do Paraíso",
+   "categoria": "Edificações",
+   "objeto": "Contratação de empresa para prestação de serviços de reforma do telhado da Unidade de Pronto Atendimento - UPA, destinada à manutenção das ações de média e alta complexidade, conforme projeto básico, executivo, memoriais, cronograma físico-financeiro, planilha orçamentária elaborados e demais documentos anexos ao processo.",
+   "valor_estimado": 1268533.09,
+   "data_publicacao": "2026-12-29T11:50:21",
+   "data_abertura": "2026-12-29T16:00:00",
+   "data_encerramento": "2027-01-21T08:50:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18241349000180/2026/202",
    "link_origem": ""
   },
   {
@@ -44730,6 +45631,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/83102293000145/2026/477",
    "link_origem": ""
+  },
+  {
+   "id": "16725392000196-1-000159/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ALVINOPOLIS",
+   "uf": "MG",
+   "municipio": "Alvinópolis",
+   "categoria": "Outros",
+   "objeto": "Registro de Preços para futura e eventual aquisição de pré-moldados, em atendimento às necessidades da Secretaria Municipal de Obras Públicas do Município de Alvinópolis/MG.",
+   "valor_estimado": 321105.53,
+   "data_publicacao": "2026-12-29T11:52:13",
+   "data_abertura": "2026-12-29T07:00:00",
+   "data_encerramento": "2027-01-21T12:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/16725392000196/2026/159",
+   "link_origem": "https://app2.ammlicita.org.br/pesquisa/122830"
   },
   {
    "id": "18312983000167-1-000099/2026",
@@ -45412,6 +46330,23 @@
    "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]z_qsl_43FKaWaRLam671jieCYNdbquT/BwdqVT/SL158/t_l6rCMHtZbimLtZTsSr9f5bN9VahwLBZjMK4WR14dj8MfGSnvvGrNIW0/REV8="
   },
   {
+   "id": "18428839000190-1-000243/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE UBERABA",
+   "uf": "MG",
+   "municipio": "Uberaba",
+   "categoria": "Edificações",
+   "objeto": "A PRESENTE CONTRATAÇÃO TEM POR OBJETO A EXECUÇÃO DE OBRA DE REFORMA E REVITALIZAÇÃO DA PRAÇA LOCALIZADA NA RUA JOSÉ AMÉRICO RIBEIRO, BAIRRO TUTUNAS , NO MUNICÍPIO DE UBERABA/MG.",
+   "valor_estimado": 256252.8,
+   "data_publicacao": "2026-12-29T15:38:27",
+   "data_abertura": "2026-12-23T16:00:00",
+   "data_encerramento": "2027-01-22T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18428839000190/2026/243",
+   "link_origem": ""
+  },
+  {
    "id": "28920999000106-1-000041/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -45548,6 +46483,23 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93022003000072027"
   },
   {
+   "id": "87896874000157-1-000379/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "MUNICIPIO DE ALEGRETE",
+   "uf": "RS",
+   "municipio": "Alegrete",
+   "categoria": "Pavimentação",
+   "objeto": "contratacao de servico de limpeza urbana  incluindo pintura de meio fio  limpeza manual de vegetacao  corte e limpeza de areas gramadas e rocadas  incluindo a retirada e destinacao final de residuos  em aterro devidamente licenciado",
+   "valor_estimado": 1941000.0,
+   "data_publicacao": "2026-12-29T12:02:52",
+   "data_abertura": "2026-12-29T13:00:00",
+   "data_encerramento": "2027-01-22T09:30:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/87896874000157/2026/379",
+   "link_origem": " "
+  },
+  {
    "id": "00399857000126-1-000016/2027",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -45616,6 +46568,23 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19501205000202026"
   },
   {
+   "id": "07223670000116-1-000018/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "COMPANHIA DOCAS DO CEARá",
+   "uf": "CE",
+   "municipio": "Fortaleza",
+   "categoria": "Edificações",
+   "objeto": "Execução da obra de revitalização do Prédio NAP (Núcleo de Apoio Portuário) da Companhia Docas do Ceará, contemplando a execução dos serviços previstos nos projetos executivos de arquitetura, instalações prediais e demais projetos complementares, conforme Projeto Básico e demais condições deste Edital e seus Anexos.",
+   "valor_estimado": 0,
+   "data_publicacao": "2026-12-29T18:30:12",
+   "data_abertura": "2026-12-31T10:00:00",
+   "data_encerramento": "2027-01-22T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/07223670000116/2026/18",
+   "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105667"
+  },
+  {
    "id": "13323274000163-1-000957/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -45648,6 +46617,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/13831441000187/2026/115",
    "link_origem": "https://licitanet.com.br/sessao/210635"
+  },
+  {
+   "id": "13937032000160-1-003319/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "ESTADO DA BAHIA",
+   "uf": "BA",
+   "municipio": "Salvador",
+   "categoria": "Saneamento",
+   "objeto": "Aquisição de material de consumo por médico-hospitalar e de insumos de radiodiagnostico por imagem (CURATIVO, FRASCO, PARA DRENAGEM DE TORAX, ETC), para compor o sistema de registro de preços.",
+   "valor_estimado": 473895.9,
+   "data_publicacao": "2026-12-29T18:30:38",
+   "data_abertura": "2027-01-20T09:00:00",
+   "data_encerramento": "2027-01-22T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/13937032000160/2026/3319",
+   "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105950"
   },
   {
    "id": "37318510000111-1-000002/2027",
@@ -45750,6 +46736,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/07854402000100/2026/87",
    "link_origem": ""
+  },
+  {
+   "id": "17906314000150-1-000036/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SAO SEBASTIAO DO RIO VERDE",
+   "uf": "MG",
+   "municipio": "São Sebastião do Rio Verde",
+   "categoria": "Edificações",
+   "objeto": "Contratação de empresa, para executar prestação de serviços de engenharia por empreitada global com fornecimento de materiais, equipamentos e mão de obra para a Construção da Nova Escola Municipal Pe. Francisco de Freitas Carvalho, localizada na Rua Thomaz Constâncio, s/n, bairro Centro no município de São Sebastião do Rio Verde, na entrada da cidade. COORDENADAS GEOGRÁFICAS: – Latitude: -22.216557°S  – Longitude -44.976280°W. ART nº MG20264815377 de 01/04/2026. RESPONSÁVEL TÉCNICO: JOSÉ RUSSANO NETO – Engenheiro Civil – 428470MG.",
+   "valor_estimado": 4835677.25,
+   "data_publicacao": "2026-12-29T15:04:19",
+   "data_abertura": "2026-12-29T09:00:00",
+   "data_encerramento": "2027-01-22T14:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/17906314000150/2026/36",
+   "link_origem": "https://app2.licitardigital.com.br/pesquisa/122511"
   },
   {
    "id": "28576080000147-1-000190/2026",
@@ -46313,6 +47316,40 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98396503000022027"
   },
   {
+   "id": "18428839000190-1-000240/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE UBERABA",
+   "uf": "MG",
+   "municipio": "Uberaba",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA OBJETIVANDO A EXECUÇÃO DA OBRA DE REFORMA E REVITALIZAÇÃO DA PRAÇA LOCALIZADA NA RUA ELVIRA SILVIERI CICCI, BAIRRO ANATÊ II, NO MUNICÍPIO DE UBERABA/MG, EM ATENDIMENTO À SESURB.",
+   "valor_estimado": 275194.24,
+   "data_publicacao": "2026-12-29T13:18:56",
+   "data_abertura": "2026-12-23T16:00:00",
+   "data_encerramento": "2027-01-25T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18428839000190/2026/240",
+   "link_origem": ""
+  },
+  {
+   "id": "26461699000180-1-000012/2027",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "COMPANHIA NACIONAL DE ABASTECIMENTO",
+   "uf": "AP",
+   "municipio": "Macapá",
+   "categoria": "Outros",
+   "objeto": "Contratação de prestação de serviços técnicos especializados em Engenharia de Segurança, Medicina do Trabalho e de Saúde Ocupacional no âmbito da Superintendência Regional da Conab no Amapá, de modo a elaborar, cumprir, atualizar e executar os itens abaixo descritos, de acordo com as Normas Regulamentadoras do Ministério do Trabalho e Emprego (MTE) e outras legislações pertinentes, em consonância com as especificações, condições, quantidades e exigências estabelecidas no Edital e Anexos.",
+   "valor_estimado": 147825.15,
+   "data_publicacao": "2026-12-29T16:57:21",
+   "data_abertura": "2026-12-31T08:00:00",
+   "data_encerramento": "2027-01-25T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/26461699000180/2027/12",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13559605000012027"
+  },
+  {
    "id": "27167477000112-1-000633/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -46653,6 +47690,23 @@
    "link_origem": "https://app2.licitardigital.com.br/pesquisa/119523"
   },
   {
+   "id": "04632212000142-1-000254/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PRESIDENTE MEDICI",
+   "uf": "RO",
+   "municipio": "Presidente Médici",
+   "categoria": "Edificações",
+   "objeto": "[LICITANET] - Contratação de empresa especializada em engenharia para execução da REFORMA DA QUADRA DO DISTRITO ESTRELA DE RONDÔNIA, localizada na Avenida Padre Romano, Praça Municipal, Distrito Estrela de Rondônia, Município de Presidente Médici/RO, com área de intervenção de 872,74 m², visando atender às necessidades da Secretaria Municipal de Planejamento e Regularização Fundiária – SEMPRE.",
+   "valor_estimado": 366652.01,
+   "data_publicacao": "2026-12-29T14:18:34",
+   "data_abertura": "2026-12-29T14:17:59",
+   "data_encerramento": "2027-01-25T09:10:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04632212000142/2026/254",
+   "link_origem": "https://licitanet.com.br/sessao/212348"
+  },
+  {
    "id": "18094755000168-1-000186/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -46721,6 +47775,23 @@
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92537303001162026"
   },
   {
+   "id": "00399857000126-1-000656/2026",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+   "uf": "RN",
+   "municipio": "Natal",
+   "categoria": "Pavimentação",
+   "objeto": "Execução dos serviços de capa asfáltica com concreto betuminoso usinado a quente (cbuq), de pavimentação asfáltica com cbuq, de pavimentação asfáltica em tsd e de pavimentação em bloco intertravado de concreto (bloquete), em vias de diversos municípios inseridos na área de atuação da 12ª Superintendência Regional da Codevasf, no Estado do Rio Grande do Norte – Região Mossoró",
+   "valor_estimado": 88952920.0,
+   "data_publicacao": "2026-12-08T13:55:22",
+   "data_abertura": "2026-12-30T08:00:00",
+   "data_encerramento": "2027-01-25T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/00399857000126/2026/656",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19502005000102026"
+  },
+  {
    "id": "15126437000305-1-005231/2026",
    "fonte": "PNCP",
    "modalidade": "Pregão - Eletrônico",
@@ -46753,6 +47824,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/40478566000148/2026/11",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92867703000262026"
+  },
+  {
+   "id": "42357483000126-1-000006/2027",
+   "fonte": "PNCP",
+   "modalidade": "Pregão - Eletrônico",
+   "orgao": "COMPANHIA BRASILEIRA DE TRENS URBANOS",
+   "uf": "DF",
+   "municipio": "Brasília",
+   "categoria": "Outros",
+   "objeto": "Registro de Preços para contratação de empresa de engenharia especializada na prestação de serviços de geotecnologia e digitalização de ativos aplicados à infraestrutura ferroviária dos quatro Sistemas de Trens Urbanos do Nordeste operados pela CBTU.",
+   "valor_estimado": 0,
+   "data_publicacao": "2026-12-29T19:36:50",
+   "data_abertura": "2026-12-31T08:00:00",
+   "data_encerramento": "2027-01-25T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/42357483000126/2027/6",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=27506805000032027"
   },
   {
    "id": "53970845000176-1-000029/2026",
@@ -47350,6 +48438,23 @@
    "link_origem": ""
   },
   {
+   "id": "46177523000109-1-000326/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE SAO VICENTE",
+   "uf": "SP",
+   "municipio": "São Vicente",
+   "categoria": "Pavimentação",
+   "objeto": "Pavimentação e infraestrutura urbana em vias públicas da área insular do município de São Vicente/SP — Caminho dos Barreiros e outras vias",
+   "valor_estimado": 5981275.0,
+   "data_publicacao": "2026-12-29T17:04:57",
+   "data_abertura": "2026-12-30T17:00:00",
+   "data_encerramento": "2027-01-26T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/46177523000109/2026/326",
+   "link_origem": ""
+  },
+  {
    "id": "54689336000132-1-000109/2026",
    "fonte": "PNCP",
    "modalidade": "Concorrência - Eletrônica",
@@ -47450,6 +48555,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/63787071000104/2026/146",
    "link_origem": "https://licitanet.com.br/sessao/211679"
+  },
+  {
+   "id": "04632212000142-1-000253/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE PRESIDENTE MEDICI",
+   "uf": "RO",
+   "municipio": "Presidente Médici",
+   "categoria": "Outros",
+   "objeto": "[LICITANET] - Contratação de empresa para execução de obra de implantação de bueiros celulares de concreto, aduelas (passagem molhada), localizado na 4ª Linha, próximo ao travessão, na zona rural do Município de Presidente Médici/RO, conforme condições, especificações técnicas, quantitativos e exigências estabelecidas no Projeto Básico e seus anexos, vinculado ao Convênio nº 982861/2025.",
+   "valor_estimado": 382400.0,
+   "data_publicacao": "2026-12-29T14:06:15",
+   "data_abertura": "2026-12-29T14:05:38",
+   "data_encerramento": "2027-01-26T09:10:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04632212000142/2026/253",
+   "link_origem": "https://licitanet.com.br/sessao/212347"
   },
   {
    "id": "18803072000132-1-000200/2026",
@@ -48504,6 +49626,23 @@
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/10673078000120/2026/133",
    "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15813205001502026"
+  },
+  {
+   "id": "18428839000190-1-000239/2026",
+   "fonte": "PNCP",
+   "modalidade": "Concorrência - Eletrônica",
+   "orgao": "MUNICIPIO DE UBERABA",
+   "uf": "MG",
+   "municipio": "Uberaba",
+   "categoria": "Edificações",
+   "objeto": "CONTRATAÇÃO DE EMPRESA OBJETIVANDO A EXECUÇÃO DA OBRA DE CONSTRUÇÃO DE PRAÇA EM ESPAÇO PÚBLICO, LOCALIZADO NA RUA VENERANDA DALAQUA, BAIRRO ONEIDA MENDES, NO MUNICÍPIO DE UBERABA/MG, EM ATENDIMENTO À SESURB.",
+   "valor_estimado": 492639.87,
+   "data_publicacao": "2026-12-29T12:47:57",
+   "data_abertura": "2026-12-23T16:00:00",
+   "data_encerramento": "2027-01-27T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/18428839000190/2026/239",
+   "link_origem": ""
   },
   {
    "id": "74118514000182-1-000003/2027",
